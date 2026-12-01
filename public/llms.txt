@@ -58,6 +58,12 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 - [LLM Fine-Tuning & RAG](https://www.motion8agency.co/ai-automation/llm-fine-tuning-rag): Retrieval and tuning so answers come from your knowledge, with citations.
 - [Predictive Analytics & Custom ML Models](https://www.motion8agency.co/ai-automation/predictive-analytics-ml): Forecasting and scoring models that report their own uncertainty.
 - [Computer Vision & Generative AI](https://www.motion8agency.co/ai-automation/computer-vision-generative-ai): Image, video and generative pipelines for real production volume.
+- [AI Consulting Services](https://www.motion8agency.co/ai-automation/ai-consulting): Audits, roadmaps, training and fractional AI leadership for small businesses and enterprises.
+- [AI Consulting for Small Business](https://www.motion8agency.co/ai-automation/ai-consulting-for-small-business): A fixed-price audit, a staff AI policy and practical training for teams of 5 to 200.
+- [Enterprise AI Consulting](https://www.motion8agency.co/ai-automation/enterprise-ai-consulting): Strategy, governance and use-case portfolios for organisations with real risk to manage.
+- [AI Readiness Audit](https://www.motion8agency.co/ai-automation/ai-readiness-audit): A fixed-price review ending in a ranked, costed list of where AI fits — and where it doesn’t.
+- [AI Training for Teams](https://www.motion8agency.co/ai-automation/ai-training-for-teams): Hands-on workshops and cohorts that teach staff to use approved AI tools on real work.
+- [Fractional Chief AI Officer](https://www.motion8agency.co/ai-automation/fractional-chief-ai-officer): Senior AI leadership for 8–16 hours a week, without a full-time executive hire.
 
 ## Ecommerce platforms
 
@@ -78,12 +84,22 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 ## Blog
 
 - [Blog index](https://www.motion8agency.co/blog): Insights on search, AI and growth infrastructure
+- [How much does AI consulting cost in 2026?](https://www.motion8agency.co/blog/ai-consulting-cost): AI consulting cost is set by scope, company size and whether you buy a deliverable or a retainer. Here is how each moves the number, and what we charge.
+- [AI readiness checklist for small businesses](https://www.motion8agency.co/blog/ai-readiness-checklist-small-business): Seven things to check before a small business spends money on AI, each with a quick test you can run this week.
+- [How to choose an AI consultant (and the red flags to avoid)](https://www.motion8agency.co/blog/how-to-choose-an-ai-consultant): The right AI consultant leaves you with a fixed scope, a way to measure success and outputs you own. Here is how to test for that before you sign.
+- [How to get cited by ChatGPT, Perplexity and AI Overviews](https://www.motion8agency.co/blog/get-cited-by-chatgpt-perplexity): AI assistants can only cite what they can retrieve, parse and trust. Here is the practical work behind each of those three, and how to tell whether it is paying off.
+- [RAG vs fine-tuning: which one does your product actually need?](https://www.motion8agency.co/blog/rag-vs-fine-tuning): Retrieval fills gaps in what a model knows; fine-tuning changes how it behaves. Most products need the first and assume they need the second.
+- [AI customer support agents: build, buy, or both?](https://www.motion8agency.co/blog/ai-customer-support-agent-build-vs-buy): The model is rarely the hard part. Grounding, guardrails on writes and the handover to a human decide whether a support agent helps or embarrasses you.
+- [MVP development cost and timeline: what drives the number](https://www.motion8agency.co/blog/mvp-development-cost): An MVP price is a statement about scope. Here is what actually moves the number, where the money hides after launch, and how to spend less without building something you will throw away.
+- [How to hire a dedicated development team and keep control](https://www.motion8agency.co/blog/hire-dedicated-development-team): Outsourced engineering rarely fails on talent. It fails on continuity, ownership and visibility, and all three are settled in the terms you agree before anyone writes code.
+- [Shopify Plus migration checklist: protect your SEO](https://www.motion8agency.co/blog/shopify-plus-migration-checklist): Upgrading to Shopify Plus rarely hurts rankings on its own. What hurts them is everything teams change at the same time without a map.
 - [AEO vs GEO vs SEO: what actually changes](https://www.motion8agency.co/blog/aeo-vs-geo-vs-seo): Three acronyms, one shared foundation, and two genuinely different targets. Here is what changes in practice — and what does not.
 - [Product-led SEO: when the product is the content](https://www.motion8agency.co/blog/product-led-seo): Blog posts compete with everyone. Pages generated from something only your product knows compete with almost nobody. The catch is that most companies do not have the data they think they do.
 - [The marketing automation stack, by stage](https://www.motion8agency.co/blog/marketing-automation-stack-by-stage): Most automation problems are not tooling problems. They are a company running Series B tooling on pre-seed process, or the reverse.
 
 ## Offers
 
+- [AI Readiness Audit](https://www.motion8agency.co/ai-automation/ai-readiness-audit): Fixed-price AI readiness assessment — $2,500 small business (2 weeks), $7,500 growth (3 weeks), from $25,000 enterprise; fee credited against a build started within 90 days.
 - [$399 Local Business Website Bundle](https://www.motion8agency.co/local-business-website-bundle): Custom website + SEO + AEO/GEO + branding + free hosting for local businesses. One-time $399 flat fee.
 
 ## Company
