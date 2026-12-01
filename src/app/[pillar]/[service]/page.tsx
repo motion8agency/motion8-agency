@@ -28,6 +28,7 @@ import {
   serviceSchema,
 } from "@/lib/seo";
 import { PricingTiers } from "@/components/service/PricingTiers";
+import { FREE_AI_TOOLS } from "@/components/tools/toolLinks";
 
 const EYEBROW = "text-[11.5px] font-extrabold uppercase tracking-[.16em]";
 /* Same scale as Process, CaseStack and ServiceGrid. */
@@ -126,6 +127,8 @@ export default async function ServicePage({ params }: Params) {
     { name: service.name, path },
   ];
   const siblings = pillar.services.filter((s) => s.slug !== service.slug);
+  /* The AI consulting hub links out to the three free AI tools. */
+  const freeTools = service.slug === "ai-consulting" ? FREE_AI_TOOLS : null;
 
   /* Full approved set from the artboards; the inline copy is the fallback. */
   const ported = getFaqs(`${pillar.slug}/${service.slug}`);
@@ -148,11 +151,14 @@ export default async function ServicePage({ params }: Params) {
         ...(relatedCases.length ? [{ id: "case-studies", label: "Case studies" }] : []),
         { id: "timeline", label: "Timeline" },
         { id: "overview", label: "Our approach" },
+        ...(freeTools ? [{ id: "free-tools", label: "Free AI tools" }] : []),
+        ...(detail.relatedLinks?.length ? [{ id: "related", label: "Related" }] : []),
         { id: "faq", label: "FAQ" },
       ]
     : [
         { id: "includes", label: "What's included" },
         { id: "process", label: "How we work" },
+        ...(freeTools ? [{ id: "free-tools", label: "Free AI tools" }] : []),
         { id: "faq", label: "FAQ" },
       ];
 
@@ -526,6 +532,81 @@ export default async function ServicePage({ params }: Params) {
             ))}
           </div>
         </section>
+
+        {/* Free AI tools — AI consulting hub only */}
+        {freeTools && (
+          <Reveal as="section" id="free-tools" className={`${SECTION} bg-cream text-light-body`}>
+            <div className={EYEBROW_LIGHT}>Free AI tools</div>
+            <SplitReveal as="h2" className={H2}>
+              Start with a free tool
+            </SplitReveal>
+            <div className="mt-10 grid gap-5 md:grid-cols-3">
+              {freeTools.map((tool) => (
+                <Link
+                  key={tool.href}
+                  href={tool.href}
+                  data-reveal
+                  className="group flex flex-col rounded-card border border-edge-card bg-white p-7 transition-shadow duration-300 hover:shadow-caseLight md:p-8"
+                >
+                  <span className={EYEBROW_LIGHT}>Free {tool.kind.toLowerCase()}</span>
+                  <h3 className="mt-3 text-[20px] font-extrabold leading-[1.3] tracking-[-0.015em] transition-colors group-hover:text-terracotta-dark">
+                    {tool.name}
+                  </h3>
+                  <p className="m-0 mt-3 flex-1 text-[15px] leading-[1.7] text-light-muted">
+                    {tool.blurb}
+                  </p>
+                  <span className="mt-6 inline-flex items-center gap-2 text-[13px] font-bold text-terracotta-dark">
+                    Use the {tool.kind.toLowerCase()}
+                    <span
+                      aria-hidden
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    >
+                      →
+                    </span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </Reveal>
+        )}
+
+        {/* Related services and tools */}
+        {detail?.relatedLinks && detail.relatedLinks.length > 0 && (
+          <Reveal as="section" id="related" className={`${SECTION} bg-cream text-light-body`}>
+            <div className={EYEBROW_LIGHT}>Go further</div>
+            <SplitReveal as="h2" className={H2}>
+              Related services and tools
+            </SplitReveal>
+            <div
+              className={`mt-10 grid gap-5 ${detail.relatedLinks.length > 2 ? "md:grid-cols-3" : "md:grid-cols-2"}`}
+            >
+              {detail.relatedLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  data-reveal
+                  className="group flex flex-col rounded-card border border-edge-card bg-white p-7 transition-shadow duration-300 hover:shadow-caseLight md:p-8"
+                >
+                  <h3 className="m-0 text-[20px] font-extrabold leading-[1.3] tracking-[-0.015em] transition-colors group-hover:text-terracotta-dark">
+                    {link.label}
+                  </h3>
+                  <p className="m-0 mt-3 flex-1 text-[15px] leading-[1.7] text-light-muted">
+                    {link.blurb}
+                  </p>
+                  <span className="mt-6 inline-flex items-center gap-2 text-[13px] font-bold text-terracotta-dark">
+                    Learn more
+                    <span
+                      aria-hidden
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    >
+                      →
+                    </span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </Reveal>
+        )}
 
         <FaqSection id="faq" heading={`${service.name} — questions`} faqs={faqs} tone="stone" />
 

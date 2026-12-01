@@ -58,6 +58,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/contact", 0.8),
     /* Landing pages — high-priority ad destinations */
     entry("/local-business-website-bundle", 0.9, "weekly"),
+    /* Free AI tools */
+    entry("/ai-readiness-score", 0.8),
+    entry("/ai-roi-calculator", 0.8),
+    entry("/ai-policy-template", 0.8),
     /* /privacy, /terms and /thank-you stay out on purpose: they are
        noindex until they carry final signed counsel wording. */
   ];

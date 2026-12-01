@@ -35,6 +35,8 @@ export type ServiceDetail = {
   relatedCases: string[];
   /** Blog post slugs from posts.ts that relate to this service. */
   relatedPosts: string[];
+  /** Optional internal links to related services or free tools, shown as cards. */
+  relatedLinks?: { label: string; href: string; blurb: string }[];
   /**
    * Optional published pricing, rendered as cards and emitted as Offer schema.
    * Prices are owner-approved (USD). `priceFrom`/`priceTo` are numbers for

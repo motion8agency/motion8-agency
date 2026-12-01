@@ -275,3 +275,46 @@ html:not(.skip-intro) .home-hero {
   background: #1b130d;
   color: #fff;
 }
+
+/* =========================================================================
+   Print: the AI policy template prints as a plain document. Site chrome
+   (nav, footer, progress bar, skip link) sits outside <main>; anything inside
+   <main> that should not print carries .print-hide.
+   ========================================================================= */
+@media print {
+  @page {
+    margin: 18mm 16mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  body > *:not(main),
+  .print-hide,
+  [data-loader] {
+    display: none !important;
+  }
+  .print-plain {
+    background: #fff !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    color: #000 !important;
+  }
+  .print-plain [role="note"],
+  [role="note"].print-plain {
+    border: 1px solid #000 !important;
+    padding: 10px 14px !important;
+    margin-bottom: 18px !important;
+  }
+  .policy-clause {
+    break-inside: avoid-page;
+  }
+  .policy-clause h2 {
+    break-after: avoid;
+  }
+}

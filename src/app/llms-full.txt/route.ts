@@ -4,6 +4,9 @@ import { getServiceDetail } from "@/content/service-details";
 import { PILLARS, PLATFORMS, PLATFORM_PARENT } from "@/content/pillars";
 import { POSTS } from "@/content/posts";
 import { HOME_FAQS, SITE } from "@/content/site";
+import { aiPolicyTemplate } from "@/content/tools/ai-policy-template";
+import { readinessQuiz } from "@/content/tools/readiness-quiz";
+import { roiCalculator } from "@/content/tools/roi-calculator";
 
 /**
  * /llms-full.txt — a full Markdown digest of the site for LLM ingestion
@@ -174,6 +177,44 @@ function build(): string {
       ...faqBlock(post.faqs),
     );
   }
+
+  push("## Free AI tools", "");
+  const toolPage = (
+    t: { slug: string; h1: string; lede: string; answer: string; sections: { heading: string; body: string[] }[]; faqs: { question: string; answer: string }[] },
+    extra: string[],
+  ) =>
+    push(
+      `### ${t.h1}`,
+      "",
+      `URL: ${url(`/${t.slug}`)}`,
+      "",
+      t.lede,
+      "",
+      t.answer,
+      "",
+      ...extra,
+      ...t.sections.flatMap((s) => [`#### ${s.heading}`, "", ...s.body.flatMap((p) => [p, ""])]),
+      ...faqBlock(t.faqs),
+    );
+  toolPage(readinessQuiz, [
+    `Free, ungated quiz: ${readinessQuiz.questions.length} questions scored 0–3 across ${Array.from(
+      new Set(readinessQuiz.questions.map((q) => q.dimension)),
+    ).join(", ")}.`,
+    "",
+    "Score bands:",
+    ...list(readinessQuiz.bands.map((b) => `${b.min}–${b.max}%: ${b.label} — ${b.summary}`)),
+    "",
+  ]);
+  toolPage(roiCalculator, ["Formula:", ...list(roiCalculator.formula), ""]);
+  toolPage(aiPolicyTemplate, [
+    `Template: ${aiPolicyTemplate.title}`,
+    "",
+    `Disclaimer: ${aiPolicyTemplate.disclaimer}`,
+    "",
+    "Clauses:",
+    ...list(aiPolicyTemplate.clauses.map((c) => c.heading)),
+    "",
+  ]);
 
   push("## Contact", "", `- Start a project: ${url("/contact")}`, `- Email: ${SITE.email}`, "");
 

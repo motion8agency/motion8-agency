@@ -1,3 +1,5 @@
+import * as consultingA from "./consulting/phase2-a";
+import * as consultingB from "./consulting/phase2-b";
 /**
  * The service taxonomy. One source of truth for: the Home pillar strip, the
  * pillar hub pages, every service page, the nav mega-menus, and sitemap.ts.
@@ -1273,6 +1275,12 @@ export const PILLARS: Pillar[] = [
     ],
   },
 ];
+
+/* Phase 2 AI consulting offers live in their own modules; append them here. */
+PILLARS.find((p) => p.slug === "ai-automation")?.services.push(
+  ...consultingA.services,
+  ...consultingB.services,
+);
 
 /* Keep each pillar's service count in sync with its services array, so
    adding a service never leaves a stale "N services" on the page. */

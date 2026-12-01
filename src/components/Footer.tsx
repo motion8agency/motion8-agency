@@ -4,9 +4,18 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { FOOTER_COLUMNS, SITE, SOCIALS } from "@/content/site";
+import { FREE_AI_TOOLS } from "@/components/tools/toolLinks";
 import { gsap, useGSAP, prefersReducedMotion } from "@/lib/gsap";
 
-const FOOTER_HEADINGS = ["Company", "What we run", "Legal", "Get in touch"];
+const FOOTER_HEADINGS = ["Company", "What we run", "Free AI tools", "Legal", "Get in touch"];
+
+/* "Free AI tools" sits after "What we run". */
+const COLUMNS = [
+  FOOTER_COLUMNS[0],
+  FOOTER_COLUMNS[1],
+  FREE_AI_TOOLS.map((t) => ({ label: t.name, href: t.href })),
+  ...FOOTER_COLUMNS.slice(2),
+];
 
 const ICONS: Record<string, string> = {
   LinkedIn:
@@ -90,8 +99,8 @@ export function Footer() {
           </div>
         )}
 
-        <div className="mt-14 grid w-full grid-cols-2 gap-x-8 gap-y-10 border-t border-edge-rule pt-12 text-left sm:grid-cols-2 lg:grid-cols-4">
-          {FOOTER_COLUMNS.map((column, i) => (
+        <div className="mt-14 grid w-full grid-cols-2 gap-x-8 gap-y-10 border-t border-edge-rule pt-12 text-left sm:grid-cols-3 lg:grid-cols-5">
+          {COLUMNS.map((column, i) => (
             <div key={i} data-col className="js-anim flex flex-col">
               <span className="mb-3 text-[11px] font-extrabold uppercase tracking-[.14em] text-terracotta-light">
                 {FOOTER_HEADINGS[i]}

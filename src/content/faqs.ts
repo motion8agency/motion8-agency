@@ -1,3 +1,5 @@
+import * as consultingA from "./consulting/phase2-a";
+import * as consultingB from "./consulting/phase2-b";
 /**
  * FAQ sets ported verbatim from the approved Claude Design artboards
  * (color-mockups/*.dc.html). These were written and verified in that project;
@@ -2317,4 +2319,5 @@ export const FAQ_SETS: Record<string, Faq[]> = {
   ]
 };
 
-export const getFaqs = (key: string): Faq[] => FAQ_SETS[key] ?? [];
+export const getFaqs = (key: string): Faq[] =>
+  FAQ_SETS[key] ?? consultingA.faqs[key] ?? consultingB.faqs[key] ?? [];
