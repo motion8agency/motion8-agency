@@ -64,6 +64,24 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 - [AI Readiness Audit](https://www.motion8agency.co/ai-automation/ai-readiness-audit): A fixed-price review ending in a ranked, costed list of where AI fits — and where it doesn’t.
 - [AI Training for Teams](https://www.motion8agency.co/ai-automation/ai-training-for-teams): Hands-on workshops and cohorts that teach staff to use approved AI tools on real work.
 - [Fractional Chief AI Officer](https://www.motion8agency.co/ai-automation/fractional-chief-ai-officer): Senior AI leadership for 8–16 hours a week, without a full-time executive hire.
+- [AI Strategy & Roadmap](https://www.motion8agency.co/ai-automation/ai-strategy-roadmap): AI strategy consulting that ends in a costed roadmap with owners, budgets and decision gates.
+- [AI Use-Case Discovery Workshop](https://www.motion8agency.co/ai-automation/ai-use-case-workshop): A one-day session to surface, score and shortlist AI use cases.
+- [AI Governance & Policy](https://www.motion8agency.co/ai-automation/ai-governance-policy): AI usage policies for small teams and governance frameworks for enterprises.
+- [AI Compliance Readiness](https://www.motion8agency.co/ai-automation/ai-compliance-readiness): EU AI Act, GDPR and HIPAA readiness work done alongside your legal counsel — not legal advice or certification.
+- [AI Security & LLM Testing](https://www.motion8agency.co/ai-automation/ai-security-llm-testing): Testing LLM applications for prompt injection, data leakage and access-control gaps.
+- [Private & Self-Hosted AI Deployment](https://www.motion8agency.co/ai-automation/private-ai-deployment): Models in your own cloud, VPC or on-prem, so data never leaves your environment.
+- [Microsoft 365 Copilot & ChatGPT Enterprise Rollout](https://www.motion8agency.co/ai-automation/copilot-chatgpt-enterprise-rollout): Adoption plans, permissions hygiene, playbooks and training for AI licences you already pay for.
+- [AI Agent Strategy](https://www.motion8agency.co/ai-automation/ai-agent-strategy): Which workflows to hand to AI agents, at what autonomy, with what guardrails.
+- [AI Data Readiness](https://www.motion8agency.co/ai-automation/ai-data-readiness): Getting documents, knowledge bases, CRM data and permissions ready for AI to use.
+- [AI Vendor & Tool Selection](https://www.motion8agency.co/ai-automation/ai-vendor-tool-selection): Build vs buy, shortlists, pilots and contract questions before you sign.
+- [AI ROI Audit](https://www.motion8agency.co/ai-automation/ai-roi-audit): For companies already paying for AI tools: usage, value, waste, and what to cut or scale.
+- [AI for Sales & Marketing Teams](https://www.motion8agency.co/ai-automation/ai-for-sales-marketing): Prospect research, content operations, CRM enrichment and lead scoring with AI.
+
+## Free AI tools
+
+- [AI Readiness Score](https://www.motion8agency.co/ai-readiness-score): Free 12-question AI readiness assessment scoring data, processes, tools, people, risk and budget — no email required.
+- [AI ROI Calculator](https://www.motion8agency.co/ai-roi-calculator): Free calculator estimating hours saved, annual savings, first-year net and payback for automating a workflow.
+- [AI Policy Template](https://www.motion8agency.co/ai-policy-template): Free AI acceptable use policy template for employees, downloadable as text or PDF.
 
 ## Ecommerce platforms
 
@@ -100,6 +118,9 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 ## Offers
 
 - [AI Readiness Audit](https://www.motion8agency.co/ai-automation/ai-readiness-audit): Fixed-price AI readiness assessment — $2,500 small business (2 weeks), $7,500 growth (3 weeks), from $25,000 enterprise; fee credited against a build started within 90 days.
+- [AI Use-Case Discovery Workshop](https://www.motion8agency.co/ai-automation/ai-use-case-workshop): One day — $3,500 small business, $8,000 enterprise.
+- [AI Strategy & Roadmap](https://www.motion8agency.co/ai-automation/ai-strategy-roadmap): $12,000–$30,000 mid-market; enterprise from $40,000.
+- [AI Policy Pack & Governance Framework](https://www.motion8agency.co/ai-automation/ai-governance-policy): $3,000 AI Policy Pack (small business); $20,000–$60,000 enterprise governance framework.
 - [$399 Local Business Website Bundle](https://www.motion8agency.co/local-business-website-bundle): Custom website + SEO + AEO/GEO + branding + free hosting for local businesses. One-time $399 flat fee.
 
 ## Company
