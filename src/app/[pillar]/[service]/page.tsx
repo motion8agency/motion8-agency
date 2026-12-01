@@ -24,8 +24,10 @@ import {
   breadcrumbSchema,
   buildMetadata,
   faqSchema,
+  offersSchema,
   serviceSchema,
 } from "@/lib/seo";
+import { PricingTiers } from "@/components/service/PricingTiers";
 
 const EYEBROW = "text-[11.5px] font-extrabold uppercase tracking-[.16em]";
 /* Same scale as Process, CaseStack and ServiceGrid. */
@@ -142,6 +144,7 @@ export default async function ServicePage({ params }: Params) {
         { id: "fit", label: "Is it a fit?" },
         { id: "includes", label: "What's included" },
         { id: "deliverables", label: "Deliverables" },
+        ...(detail.pricing ? [{ id: "pricing", label: "Pricing" }] : []),
         ...(relatedCases.length ? [{ id: "case-studies", label: "Case studies" }] : []),
         { id: "timeline", label: "Timeline" },
         { id: "overview", label: "Our approach" },
@@ -164,6 +167,7 @@ export default async function ServicePage({ params }: Params) {
             description: detail?.intro[0] ? truncate(detail.intro[0]) : service.metaDescription,
             path,
             category: pillar.name,
+            offers: detail?.pricing ? offersSchema(detail.pricing.tiers, path) : undefined,
           }),
         ]}
       />
@@ -324,6 +328,10 @@ export default async function ServicePage({ params }: Params) {
                 })}
               </ul>
             </Reveal>
+
+            {detail.pricing && (
+              <PricingTiers pricing={detail.pricing} contactHref={contactHref} />
+            )}
 
             {/* Related case studies */}
             {relatedCases.length > 0 && (

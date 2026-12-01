@@ -448,7 +448,7 @@ export const PILLARS: Pillar[] = [
     stats: [
       { value: "11", label: "Services in this pillar" },
       { value: "2 wk", label: "Release increments" },
-      { value: "30", label: "Engineers and designers" },
+      { value: "25", label: "Team members" },
       { value: "7", label: "Countries served" },
     ],
     process: BUILD_PROCESS,
@@ -851,7 +851,7 @@ export const PILLARS: Pillar[] = [
     stats: [
       { value: "6", label: "Services in this pillar" },
       { value: "1", label: "Workflow live first" },
-      { value: "30", label: "Engineers and designers" },
+      { value: "25", label: "Team members" },
       { value: "7", label: "Countries served" },
     ],
     process: AI_PROCESS,
@@ -1072,9 +1072,217 @@ export const PILLARS: Pillar[] = [
           },
         ],
       },
+      {
+        slug: "ai-consulting",
+        name: "AI Consulting Services",
+        blurb: "Audits, roadmaps, training and fractional AI leadership for small businesses and enterprises.",
+        metaTitle: "AI Consulting Services for Business | Motion 8 Agency",
+        metaDescription:
+          "AI consulting for small businesses and enterprises: readiness audits from $2,500, roadmaps, team training and fractional AI leadership. You own every output.",
+        h1: "AI advice that ends in something working.",
+        lede: "Most AI consulting ends in a slide deck. Ours starts with a fixed-price audit, ends in a written plan you own, and sits next to the engineers who can build it.",
+        includes: [
+          "AI Readiness Audit with a ranked, costed list of use cases",
+          "Use-case discovery workshops for leadership and team leads",
+          "AI strategy, policy and governance written for your business",
+          "Team training, pilots and fractional Chief AI Officer support",
+        ],
+        faqs: [
+          {
+            question: "Is this for small businesses or enterprises?",
+            answer:
+              "Both, on separate tracks. Small businesses get fixed-price audits, policies and training sized for teams of 5 to 200. Enterprises get scoped audits, strategy and governance built with IT, security and legal. The method is the same; the depth and the price change.",
+          },
+          {
+            question: "Do you only advise, or do you build too?",
+            answer:
+              "Both. Engineers sit on the same team, so a recommendation can move into a pilot without a handover to another vendor. You are never obliged to build with us — the roadmap is written so any competent team could deliver it.",
+          },
+          {
+            question: "Do you guarantee results?",
+            answer:
+              "No. Nobody can honestly guarantee savings before looking at your processes and data. We commit to a fixed scope, published prices, honest recommendations — including when not to use AI — and measuring every pilot against a baseline agreed up front.",
+          },
+        ],
+      },
+      {
+        slug: "ai-consulting-for-small-business",
+        name: "AI Consulting for Small Business",
+        blurb: "A fixed-price audit, a staff AI policy and practical training for teams of 5 to 200.",
+        metaTitle: "AI Consultant for Small Business | Motion 8 Agency",
+        metaDescription:
+          "AI consulting for small business: a $2,500 readiness audit, a staff AI policy and hands-on training, so your team uses AI safely and first projects pay off.",
+        h1: "Practical AI for teams without an AI department.",
+        lede: "You don’t need a data scientist to get value from AI. You need to know which two or three tasks to start with, a policy your staff can follow, and the tools set up properly.",
+        includes: [
+          "Two-week AI Readiness Audit with costed, ranked use cases",
+          "AI usage policy, approved-tools list and staff guidance",
+          "Hands-on team training in the tools you already pay for",
+          "Help building the first automation or assistant, if you want it",
+        ],
+        faqs: [
+          {
+            question: "Is AI worth it for a business our size?",
+            answer:
+              "Often, but not everywhere. Businesses with repeated admin, inbox, quoting or reporting work usually find a few tasks worth changing. The audit answers the question with your own processes and numbers, and says plainly if the honest answer is not yet.",
+          },
+          {
+            question: "Do we need new software?",
+            answer:
+              "Usually not to start. Most small businesses already pay for Microsoft 365 or Google Workspace, and early gains often come from using the AI built into them properly, with a clear policy. New tools are recommended only where they earn their subscription.",
+          },
+          {
+            question: "How much of our time does it take?",
+            answer:
+              "A few hours across the two weeks: a kickoff call, short interviews with the people who do the work, and a readout session. We do the analysis and the writing, and you make the decisions about what to pursue, what to park and what to leave alone.",
+          },
+        ],
+      },
+      {
+        slug: "enterprise-ai-consulting",
+        name: "Enterprise AI Consulting",
+        blurb: "Strategy, governance and use-case portfolios for organisations with real risk to manage.",
+        metaTitle: "Enterprise AI Consulting & Strategy | Motion 8 Agency",
+        metaDescription:
+          "Enterprise AI consulting: strategy, governance and use-case portfolios built with your IT, security and legal teams, from audit to fractional AI leadership.",
+        h1: "AI strategy that survives security review.",
+        lede: "Enterprise AI stalls less on models than on ownership, data access and governance. We start where your architects, security team and counsel will push back, and plan from there.",
+        includes: [
+          "Enterprise readiness audit across data, architecture, security and skills",
+          "Use-case portfolio scored on value, risk and feasibility",
+          "AI strategy and roadmap with owners, budgets and decision gates",
+          "Governance framework prepared alongside your legal and risk teams",
+        ],
+        faqs: [
+          {
+            question: "How is this different from a large consultancy’s AI strategy?",
+            answer:
+              "A smaller team, senior people doing the work, and engineers alongside them who can build a pilot when the roadmap calls for one. We won’t claim a global firm’s scale; we offer a shorter path from plan to working system, with every document owned by you.",
+          },
+          {
+            question: "How long does an enterprise AI strategy take?",
+            answer:
+              "Usually around two months from audit kickoff to a signed-off roadmap and governance framework, depending on the number of business units and how quickly stakeholders are available. Pilots can start on the agreed architecture before every part of the strategy is final.",
+          },
+          {
+            question: "Can you build what the roadmap recommends?",
+            answer:
+              "Yes. Motion 8 Agency has engineering teams for AI integration, agents and automation, so a pilot can start without a second procurement round. The roadmap is still written vendor-neutral, with reasoning for each platform choice, so you can deliver it internally or with another partner.",
+          },
+        ],
+      },
+      {
+        slug: "ai-readiness-audit",
+        name: "AI Readiness Audit",
+        blurb: "A fixed-price review ending in a ranked, costed list of where AI fits — and where it doesn’t.",
+        metaTitle: "AI Readiness Audit & Assessment | Motion 8 Agency",
+        metaDescription:
+          "A fixed-price AI readiness audit for small, mid-market and enterprise teams: processes, data, tools and risk reviewed, with a ranked, costed plan. From $2,500.",
+        h1: "Know where AI pays before you spend on it.",
+        lede: "Two to three weeks, a fixed price, and a ranked list of use cases with cost, effort and risk against each — including the ones we recommend you don’t pursue.",
+        includes: [
+          "Interviews with the people who do the work, not just leadership",
+          "Review of tools, data sources and current (often unofficial) AI use",
+          "Ranked use cases with cost, effort, risk and expected payback",
+          "Readout session and a written report you own",
+        ],
+        faqs: [
+          {
+            question: "What do we get at the end?",
+            answer:
+              "A written report and a live readout session covering your current state, the risks found, a ranked list of use cases with cost and effort against each, and a recommended first step. The report is yours to keep and act on with any team, including your own.",
+          },
+          {
+            question: "Can we do the audit without committing to anything else?",
+            answer:
+              "Yes. The audit is a standalone, fixed-price engagement with no obligation to buy anything afterwards. If you do start a build with us within 90 days, the audit fee is credited against that work; if not, the report still stands on its own as a plan any team can use.",
+          },
+          {
+            question: "How long does it take?",
+            answer:
+              "Two weeks for the Small Business audit and three for Growth. Enterprise audits are scoped after a call because the number of teams and systems varies widely. The readout is booked at kickoff, so the end date is fixed from day one.",
+          },
+        ],
+      },
+      {
+        slug: "ai-training-for-teams",
+        name: "AI Training for Teams",
+        blurb: "Hands-on workshops and cohorts that teach staff to use approved AI tools on real work.",
+        metaTitle: "AI Training for Employees & Teams | Motion 8 Agency",
+        metaDescription:
+          "Hands-on AI training for employees: half-day and full-day team workshops or a six-week cohort, built on your own work, tools and AI policy. From $2,500.",
+        h1: "Training on your work, not on generic demos.",
+        lede: "Staff learn fastest when the examples are their own emails, documents and reports. Every session is built on your tasks, your approved tools and your policy.",
+        includes: [
+          "Half-day and full-day workshops for up to 20 people",
+          "Six-week cohort with practice assignments between sessions",
+          "Exercises built from your real documents and workflows",
+          "Policy-aware guidance on what data can go into which tool",
+        ],
+        faqs: [
+          {
+            question: "Do you train leadership teams separately?",
+            answer:
+              "We can, and it often helps. Leadership sessions focus on where AI fits the business, what to fund and which risks to manage; team sessions focus on doing daily work faster and safely. Running both means managers can support the habits their teams are building.",
+          },
+          {
+            question: "Is it remote or in person?",
+            answer:
+              "Remote by default, delivered live and interactively rather than as pre-recorded video, so attendees can work on their own tasks and ask questions as they go. In-person sessions are available by arrangement, and we agree the format and follow-up support when we scope the session.",
+          },
+          {
+            question: "Who should attend?",
+            answer:
+              "Anyone who uses email and documents daily. Mixed groups work, but sessions land best when attendees share similar tasks, such as a sales team, an operations team or a leadership group. Capping workshops at 20 people keeps them hands-on, and larger teams are split into separate sessions.",
+          },
+        ],
+      },
+      {
+        slug: "fractional-chief-ai-officer",
+        name: "Fractional Chief AI Officer",
+        blurb: "Senior AI leadership for 8–16 hours a week, without a full-time executive hire.",
+        metaTitle: "Fractional Chief AI Officer (CAIO) | Motion 8 Agency",
+        metaDescription:
+          "A fractional Chief AI Officer owns your AI roadmap, vendors, governance and delivery for 8–16 hours a week, from $6,000 a month, with a three-month minimum.",
+        h1: "AI leadership on the calendar, not on the payroll.",
+        lede: "Someone senior has to own AI: the roadmap, the vendor decisions, the policy and the scoreboard. A fractional Chief AI Officer does that for a share of the week.",
+        includes: [
+          "Ownership of the AI roadmap and use-case portfolio",
+          "Vendor, platform and build-versus-buy decisions",
+          "Governance, policy upkeep and risk reporting",
+          "Monthly reporting to leadership or the board",
+        ],
+        faqs: [
+          {
+            question: "How much time do we get?",
+            answer:
+              "Between 8 and 16 hours a week, depending on the level agreed. The rhythm of leadership sessions and how decisions are handled between meetings are set when we scope the engagement. Time is planned monthly against the roadmap rather than logged against individual tickets, so effort follows priorities.",
+          },
+          {
+            question: "Why a three-month minimum?",
+            answer:
+              "Because the first month is mostly spent learning your business, systems and people. Value shows once decisions land and pilots move, which usually takes a quarter. A shorter engagement would mostly pay for onboarding, so a three-month minimum protects your budget as much as ours.",
+          },
+          {
+            question: "Can you help us hire a full-time AI lead later?",
+            answer:
+              "Yes. A fractional role is a good way to define the job before hiring for it. We can write the role, help interview candidates and hand over the roadmap, governance records and vendor relationships so nothing is lost in the transition.",
+          },
+        ],
+      },
     ],
   },
 ];
+
+/* Keep each pillar's service count in sync with its services array, so
+   adding a service never leaves a stale "N services" on the page. */
+for (const pillar of PILLARS) {
+  const n = String(pillar.services.length);
+  pillar.eyebrow = pillar.eyebrow.replace(/\d+ services/, `${n} services`);
+  pillar.stats = pillar.stats.map((stat) =>
+    stat.label === "Services in this pillar" ? { ...stat, value: n } : stat,
+  );
+}
 
 /** Platform-expert pages, nested under ecommerce development. */
 export type Platform = {

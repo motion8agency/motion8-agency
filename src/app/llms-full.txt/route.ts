@@ -81,6 +81,18 @@ function build(): string {
               "Not a fit if:",
               ...list(d.notFit),
               "",
+              ...(d.pricing
+                ? [
+                    `Pricing (USD) — ${d.pricing.heading}:`,
+                    ...list(
+                      d.pricing.tiers.map((t) =>
+                        [t.name, t.price, t.duration].filter(Boolean).join(" — "),
+                      ),
+                    ),
+                    ...(d.pricing.note ? ["", d.pricing.note] : []),
+                    "",
+                  ]
+                : []),
             ]
           : []),
         ...faqBlock(getFaqs(`${p.slug}/${s.slug}`).length ? getFaqs(`${p.slug}/${s.slug}`) : s.faqs),

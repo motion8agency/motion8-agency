@@ -190,6 +190,57 @@ export const faqSchema = (faqs: { question: string; answer: string }[]): Json =>
   })),
 });
 
+const UNIT_CODE = { month: "MON", hour: "HUR" } as const;
+const UNIT_TEXT = { month: "MONTH", hour: "HOUR" } as const;
+
+/**
+ * Offer nodes for published pricing tiers (USD). A fixed price emits `price`;
+ * a range or a recurring/hourly rate emits a UnitPriceSpecification with
+ * min/max and the billing unit. Built from the same tiers the page renders.
+ */
+export const offersSchema = (
+  tiers: {
+    name: string;
+    /** Display string; "From $X" makes priceFrom an open-ended minimum. */
+    price: string;
+    priceFrom: number;
+    priceTo?: number;
+    unit?: "one-off" | "month" | "hour";
+    includes: string[];
+  }[],
+  path: string,
+): Json[] =>
+  tiers.map((tier) => {
+    const isRange = typeof tier.priceTo === "number" && tier.priceTo > tier.priceFrom;
+    const openEnded = !isRange && /^\s*from\b/i.test(tier.price);
+    const recurring = tier.unit === "month" || tier.unit === "hour" ? tier.unit : undefined;
+    const base: Json = {
+      "@type": "Offer",
+      name: tier.name,
+      ...(tier.includes[0] ? { description: tier.includes[0] } : {}),
+      priceCurrency: "USD",
+      url: absolute(path),
+      availability: "https://schema.org/InStock",
+      seller: { "@id": ORG_ID },
+    };
+    if (!isRange && !openEnded && !recurring) return { ...base, price: tier.priceFrom };
+    return {
+      ...base,
+      priceSpecification: {
+        "@type": recurring ? "UnitPriceSpecification" : "PriceSpecification",
+        priceCurrency: "USD",
+        ...(isRange
+          ? { minPrice: tier.priceFrom, maxPrice: tier.priceTo }
+          : openEnded
+            ? { minPrice: tier.priceFrom }
+            : { price: tier.priceFrom }),
+        ...(recurring
+          ? { unitCode: UNIT_CODE[recurring], unitText: UNIT_TEXT[recurring] }
+          : {}),
+      },
+    };
+  });
+
 export const serviceSchema = ({
   name,
   description,
@@ -203,7 +254,7 @@ export const serviceSchema = ({
   path: string;
   category: string;
   audience?: string;
-  offers?: Json;
+  offers?: Json | Json[];
 }): Json => ({
   "@context": "https://schema.org",
   "@type": "Service",

@@ -2154,6 +2154,166 @@ export const FAQ_SETS: Record<string, Faq[]> = {
       "question": "What do you need from us to get a Magento project started?",
       "answer": "A sense of your catalog complexity, current platform (if any), and target markets is enough to start. We turn that into a scoped estimate and a locked plan before any development begins."
     }
+  ],
+  "ai-automation/ai-consulting": [
+    {
+      "question": "What does an AI consulting company actually do?",
+      "answer": "An AI consulting company helps you decide where AI is worth using, what it will cost and how to adopt it safely, then supports delivery. At Motion 8 Agency that means readiness audits, discovery workshops, strategy and policy, staff training, pilots and fractional AI leadership, with engineers on the same team when something needs building."
+    },
+    {
+      "question": "What are Motion 8 Agency's AI consulting prices?",
+      "answer": "Our published prices start at $2,500 for a two-week small business readiness audit and $3,500 for a one-day discovery workshop. Pilots run $10,000 to $25,000, a fractional Chief AI Officer is $6,000 to $12,000 a month, and ad-hoc advice is $200 an hour. Enterprise audits start at $25,000. All prices are in USD."
+    },
+    {
+      "question": "Should we start with an audit, a workshop or a pilot?",
+      "answer": "Start with the audit if you are unsure where AI fits, a workshop if leadership needs to agree priorities quickly, and a pilot if you already know the use case and have the data. The audit is the usual starting point because it is fixed-price and its fee is credited against any build started within 90 days."
+    },
+    {
+      "question": "Are you tied to one AI vendor?",
+      "answer": "No. We work across OpenAI, Anthropic, Google and Microsoft tools, plus open-weight models and automation platforms such as n8n, Make and Zapier. Recommendations are based on your data, existing licences, security requirements and budget, and the reasoning is written down so you can challenge it."
+    },
+    {
+      "question": "Who owns the roadmap, policies and code you produce?",
+      "answer": "You do, from the first document and the first commit. Reports, roadmaps, policies, training material, prompts and any code from a pilot are handed over in your own workspace and repositories. They are written so an internal team or another provider could pick them up without needing us."
+    },
+    {
+      "question": "Can you work across our time zone?",
+      "answer": "Yes. Our team of 25 works across the USA, the UAE and India, so we agree a fixed overlap window with clients in North America, the UK and Europe, the Gulf and Australia before work starts. Engagements are remote-first and priced in USD, with on-site workshops available by arrangement."
+    },
+    {
+      "question": "What should we prepare before the first call?",
+      "answer": "Nothing formal. It helps to bring a rough list of the tasks that take the most time, the software you already pay for, any AI tools staff use today and any concerns from leadership, IT or legal. From that conversation we recommend which step to start with, including when the honest answer is not yet."
+    }
+  ],
+  "ai-automation/ai-consulting-for-small-business": [
+    {
+      "question": "What can AI realistically do for a small business?",
+      "answer": "AI is most useful in a small business for repeated reading and writing work: drafting emails and quotes, summarising calls and documents, sorting inbound enquiries, preparing reports and answering routine customer questions. It is weaker at judgement calls with no clear pattern. The audit identifies which of these tasks matter most in your business specifically."
+    },
+    {
+      "question": "Do we need an AI policy if we only have 15 staff?",
+      "answer": "Yes, a short one. If staff use ChatGPT or similar tools, customer and company data is already going somewhere. Our $3,000 policy pack covers an AI usage policy, an approved-tools list and plain staff guidance, sized for a small team and written for your HR adviser or counsel to review."
+    },
+    {
+      "question": "Is ChatGPT, Copilot or Gemini best for a small business?",
+      "answer": "Usually whichever fits the software you already run. Microsoft 365 businesses often get the most from Copilot, Google Workspace businesses from Gemini, and ChatGPT or Claude suit teams wanting a flexible standalone assistant. The business plan matters more than the brand, because it controls data retention and admin settings."
+    },
+    {
+      "question": "What does a typical small business AI engagement cost in total?",
+      "answer": "Most small businesses start with three fixed-price pieces: the $2,500 readiness audit, the $3,000 AI policy pack and a $2,500 half-day training session, or $8,000 together. Any build is quoted separately after the audit, and the audit fee is credited against a build started within 90 days. Many teams start with the audit alone."
+    },
+    {
+      "question": "Can you set up the automation after the audit?",
+      "answer": "Yes, if you want us to. Typical first builds include inbox triage, quote or proposal drafting, CRM updates and weekly reporting, usually in Zapier, Make or n8n. Each build is quoted separately after the audit, and you can equally hand the plan to someone internal or another provider."
+    },
+    {
+      "question": "How quickly will we see time savings?",
+      "answer": "Training and better tool settings can change how people work within days, and a first automation is often live within a few weeks of the audit. We will not promise a savings figure in advance; the audit estimates hours for each use case from your own process data so you can judge it yourself."
+    }
+  ],
+  "ai-automation/enterprise-ai-consulting": [
+    {
+      "question": "What does enterprise AI consulting cover?",
+      "answer": "Enterprise AI consulting covers the decisions a larger organisation needs before scaling AI: which use cases to fund, which platforms to standardise on, how data and identity are controlled, and who approves what. We deliver it as an audit, a strategy and roadmap, a governance framework and a reference architecture, then support pilots."
+    },
+    {
+      "question": "How do you handle shadow AI already in use across the business?",
+      "answer": "Find it first, then give it a sanctioned route. The audit inventories which AI tools are in use, by which teams and with what data, without treating staff as offenders. The governance framework then sets an approved-tools list and an intake process, so useful experiments are adopted properly instead of driven underground."
+    },
+    {
+      "question": "Can you work within our procurement and security review process?",
+      "answer": "Yes. We expect vendor security questionnaires, data processing agreements and architecture review, and plan time for them. Partner James deCrescenzo has more than 25 years in IT architecture, cloud and cybersecurity, which helps when your security team needs a technical counterpart rather than a sales contact."
+    },
+    {
+      "question": "Do you help with EU AI Act, GDPR or HIPAA readiness?",
+      "answer": "Yes, as readiness and process work alongside your legal counsel. That means an inventory of AI systems, risk classification of use cases, documented data flows, human-oversight controls and records your counsel can rely on. Legal interpretation and sign-off stay with your lawyers; we do not provide legal advice."
+    },
+    {
+      "question": "Which AI platforms should an enterprise standardise on?",
+      "answer": "The right choice usually follows your existing estate: Microsoft 365 Copilot and Azure OpenAI for Microsoft-centred organisations, Gemini and Vertex AI for Google Cloud, Amazon Bedrock for AWS, with ChatGPT Enterprise or Claude for specific teams. We assess the options against your security, data residency and cost requirements rather than defaulting to one."
+    },
+    {
+      "question": "How do you measure whether an AI programme is working?",
+      "answer": "Each use case gets a baseline and a success measure before it is funded — hours, cycle time, error rate, cost per transaction or a customer outcome. The roadmap has decision gates where a pilot must show results against that baseline to scale, and the portfolio is reviewed quarterly so weak bets are stopped early."
+    }
+  ],
+  "ai-automation/ai-readiness-audit": [
+    {
+      "question": "What is an AI readiness assessment?",
+      "answer": "An AI readiness assessment checks whether a business has the processes, data, tools, skills and controls to use AI well, and where it should start. Ours is a fixed-price audit that ends in a ranked, costed list of use cases, a risk summary and a recommended first step, delivered in two to three weeks for small and mid-sized businesses."
+    },
+    {
+      "question": "What is the difference between the Small Business, Growth and Enterprise audits?",
+      "answer": "Scope. The Small Business audit ($2,500, two weeks) covers one or two core teams and their tools. Growth ($7,500, three weeks) covers several departments, more systems and a deeper data review. Enterprise (from $25,000) adds architecture, security, governance and multiple business units, and is scoped after a call."
+    },
+    {
+      "question": "How does the 90-day credit work?",
+      "answer": "If you start a build with us within 90 days of the audit readout — a pilot, an automation, an AI integration or an agent — the audit fee is credited against that build’s price. There is no obligation to build with us; the credit simply means the audit is not a sunk cost if you go ahead."
+    },
+    {
+      "question": "What do you need from our team during the audit?",
+      "answer": "A named contact, short interviews with the people who run the processes in scope, and read-only access or screenshares of the main systems. We do not need exports of production data. For a small business, the total time commitment is a few hours spread across the two weeks."
+    },
+    {
+      "question": "What if the audit finds we are not ready for AI?",
+      "answer": "Then the report says so and explains what to fix first — scattered data, undocumented processes or missing tool controls, for example — and in what order. That is a useful result: it stops money going into a project that would have stalled, and gives you a concrete list to work through before revisiting."
+    },
+    {
+      "question": "Is the AI readiness audit a security or compliance audit?",
+      "answer": "No. It reviews AI-related risk — what data goes into which tools, who approves new tools, what controls exist — but it is not a penetration test, a certification audit or legal advice. Where it finds gaps that need specialist or legal attention, it names them so you can take them to the right people."
+    }
+  ],
+  "ai-automation/ai-training-for-teams": [
+    {
+      "question": "What does AI training for employees cover?",
+      "answer": "Practical use of your approved AI tools on real work: writing effective prompts, drafting and summarising, research and analysis, checking outputs for errors, and what data must never go into which tool. Each session is built from tasks your team actually does, so people practise on their own work rather than on generic examples."
+    },
+    {
+      "question": "What is the difference between the half-day, full-day and six-week options?",
+      "answer": "The half day ($2,500) covers fundamentals and safe use for up to 20 people. The full day ($4,500) adds role-specific workflows and longer hands-on practice. The six-week cohort ($9,000) meets weekly with assignments in between, which suits teams that want lasting habits rather than a single burst of enthusiasm."
+    },
+    {
+      "question": "Do staff need any technical background?",
+      "answer": "No. Sessions are designed for non-technical staff — operations, sales, finance, marketing and leadership — and assume only that attendees work with email and documents every day. Technical teams are welcome to join, but engineering training on building with models and APIs is scoped separately."
+    },
+    {
+      "question": "Can training be tailored to Microsoft 365 Copilot or Google Gemini?",
+      "answer": "Yes. Exercises are tailored to the tool and plan your organisation has, including where Copilot or Gemini can see your files, mail and calendar and what that means for data handling. If teams use different tools, we group sessions by tool so nobody sits through demos they cannot use."
+    },
+    {
+      "question": "How do we know the training worked?",
+      "answer": "We agree a few simple measures with you before the sessions — usage of the approved tools, confidence surveys, examples of tasks now done differently — and check them afterwards. We do not promise productivity figures; the six-week cohort gives the clearest picture because attendees bring real results back to each session."
+    },
+    {
+      "question": "Can we reuse the training materials?",
+      "answer": "Yes. Slides, exercises, the prompt library and checklists are yours to reuse internally, and we agree the session format and any follow-up support when we scope the training. Because the materials are adapted to your tools and policy, they stay useful as onboarding for new starters after the training ends."
+    }
+  ],
+  "ai-automation/fractional-chief-ai-officer": [
+    {
+      "question": "What does a fractional Chief AI Officer do?",
+      "answer": "A fractional Chief AI Officer owns AI for your business part-time: setting and maintaining the roadmap, choosing tools and vendors, running governance, overseeing pilots and reporting to leadership. It is a senior, accountable role rather than an advisory hotline, with an agreed time commitment of 8 to 16 hours a week."
+    },
+    {
+      "question": "How much does a fractional Chief AI Officer cost?",
+      "answer": "$6,000 to $12,000 a month in USD, depending on whether you need closer to 8 or 16 hours a week, with a three-month minimum. That is a fraction of the cost of a full-time senior AI executive, which is hard to justify before you know how much AI work you actually have."
+    },
+    {
+      "question": "When should we choose a fractional CAIO over a full-time hire?",
+      "answer": "Choose fractional when AI decisions need a senior owner but the workload does not yet fill a full-time role, or when you want to test what the role should be before hiring. Move to full-time when AI programmes span many teams and need daily leadership; we can help define and hand over that role."
+    },
+    {
+      "question": "How is a fractional CAIO different from hourly AI advisory?",
+      "answer": "Hourly advisory at $200 an hour answers specific questions when you ask them. A fractional CAIO is accountable for outcomes: they hold the roadmap, attend leadership meetings, make or recommend decisions and chase delivery between meetings. Choose hourly for occasional second opinions, and the fractional role when someone needs to own AI."
+    },
+    {
+      "question": "Who would be our fractional Chief AI Officer?",
+      "answer": "A senior member of the Motion 8 Agency team, introduced to you and agreed before the engagement starts. They are backed by partner James deCrescenzo’s experience in IT architecture, cloud and cybersecurity and by the wider engineering team, so harder architecture, security and delivery questions have specialist support behind them."
+    },
+    {
+      "question": "What happens after the three-month minimum?",
+      "answer": "We review results and priorities with you and agree the next step together: continuing, changing the level of support, or winding down with a handover. If you are moving to an internal hire, the handover covers the roadmap, vendor notes and governance records, so your new lead starts with the full picture."
+    }
   ]
 };
 

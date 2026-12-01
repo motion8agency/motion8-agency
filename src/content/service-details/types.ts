@@ -35,6 +35,35 @@ export type ServiceDetail = {
   relatedCases: string[];
   /** Blog post slugs from posts.ts that relate to this service. */
   relatedPosts: string[];
+  /**
+   * Optional published pricing, rendered as cards and emitted as Offer schema.
+   * Prices are owner-approved (USD). `priceFrom`/`priceTo` are numbers for
+   * schema; `price` is the display string ("$2,500", "From $25,000").
+   */
+  pricing?: {
+    heading: string;
+    intro?: string;
+    tiers: PricingTier[];
+    /** Small print under the cards, e.g. the 90-day credit on the audit fee. */
+    note?: string;
+  };
+};
+
+export type PricingTier = {
+  name: string;
+  /** Display string, e.g. "$2,500", "From $25,000", "$6,000–$12,000 / month". */
+  price: string;
+  priceFrom: number;
+  priceTo?: number;
+  /** "one-off" (default) or "month" for retainers. */
+  unit?: "one-off" | "month" | "hour";
+  /** e.g. "2 weeks", "Half day, up to 20 people". */
+  duration?: string;
+  /** Who it's for, one line. */
+  bestFor?: string;
+  includes: string[];
+  /** Highlight this tier visually. */
+  featured?: boolean;
 };
 
 export type ServiceDetailMap = Record<string, ServiceDetail>;

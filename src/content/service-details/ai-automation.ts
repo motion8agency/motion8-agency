@@ -474,4 +474,801 @@ export const AI_AUTOMATION_DETAILS: ServiceDetailMap = {
     relatedCases: [],
     relatedPosts: [],
   },
+
+  "ai-automation/ai-consulting": {
+    h1: "AI Consulting Services for Small Business & Enterprise",
+    tagline: "AI advice that ends in something working.",
+    intro: [
+      "AI consulting services help a business decide where AI will actually save time or money, what it will cost, and how to adopt it safely. Motion 8 Agency runs that work as a fixed ladder: a readiness audit, a discovery workshop, a strategy or policy, team training, a pilot, and fractional AI leadership when you need it ongoing.",
+      "Smaller companies usually start with AI consulting for small business: a two-week AI readiness audit, a usage policy and a half-day of AI training for teams, so staff use tools like ChatGPT or Microsoft 365 Copilot well and safely. Larger organisations need enterprise AI consulting — governance, security review and a portfolio of use cases owned by named leaders — and often a fractional Chief AI Officer to keep it moving between board meetings.",
+      "Every engagement ends in something you own outright: the audit report, the roadmap, the policies, the training material and any code from a pilot. Because strategy and engineering sit on the same team, a recommendation can become a working pilot without a handover — but the plan is written so any competent team could deliver it, and we will say when the right answer is to buy an existing tool or to wait.",
+    ],
+    deliverables: [
+      {
+        title: "AI Readiness Audit",
+        body: "A fixed-price review of your processes, data, tools and risk, ending in a ranked list of use cases with estimated cost, effort and payback. The usual first step.",
+      },
+      {
+        title: "Use-case discovery workshop",
+        body: "One facilitated day with leadership and team leads to surface, score and shortlist AI opportunities, with a written summary of what to pilot first and what to leave alone.",
+      },
+      {
+        title: "Strategy, policy and governance",
+        body: "A roadmap with owners and budgets; an AI usage policy and approved-tools list for smaller teams; or a full governance framework for enterprises, prepared for your legal counsel to review.",
+      },
+      {
+        title: "Team AI training",
+        body: "Hands-on sessions built around your own workflows and approved tools, from a half-day workshop to a six-week cohort with practice between sessions.",
+      },
+      {
+        title: "Pilot or proof of concept",
+        body: "One use case built and measured against a baseline before anyone commits to a wider rollout, delivered by the engineers who would support it afterwards.",
+      },
+      {
+        title: "Fractional Chief AI Officer",
+        body: "Senior AI leadership for 8–16 hours a week: owning the roadmap, vendor decisions, governance and reporting to your leadership team.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Audit",
+        duration: "Weeks 1–3",
+        body: "Interviews, tool and data review, and a ranked, costed list of use cases. Small businesses finish in two weeks, mid-market in three; enterprise audits are scoped separately.",
+      },
+      {
+        phase: "Structure",
+        duration: "Weeks 3–5",
+        body: "A discovery workshop to agree priorities, then the policy, roadmap or governance framework that fits your size — each with named owners and decision points.",
+      },
+      {
+        phase: "Publish",
+        duration: "Weeks 5–12",
+        body: "Staff training on the approved tools and one pilot built and measured against its baseline. The second use case waits until the first has results.",
+      },
+      {
+        phase: "Track",
+        duration: "Monthly",
+        body: "Optional ongoing support — a fractional Chief AI Officer, hourly advisory or a managed service — reviewing adoption, cost and results against the roadmap.",
+      },
+    ],
+    goodFit: [
+      "Owners and leadership teams who know AI matters but have no clear first use case",
+      "Companies where staff already use ChatGPT or similar tools with no policy behind it",
+      "Organisations that want an independent plan before committing budget to a vendor or platform",
+      "Teams that want strategy and the engineers who can build it under one roof",
+    ],
+    notFit: [
+      "Buyers looking for a slide deck to satisfy a board, with no intention of acting on it",
+      "Companies that need formal legal advice on AI regulation — we work alongside your counsel, not instead of them",
+      "Teams expecting guaranteed savings figures before anyone has looked at their processes",
+    ],
+    stack: [
+      "ChatGPT Enterprise",
+      "Microsoft 365 Copilot",
+      "Claude",
+      "Google Gemini",
+      "n8n",
+      "Make",
+      "Zapier",
+      "Notion and Confluence",
+    ],
+    engagement:
+      "Audits, workshops, policy packs and training are fixed-price; pilots are quoted within a published range; fractional leadership runs on a monthly retainer. All prices are in USD, work is remote-first with agreed time-zone overlap, and on-site sessions are available by arrangement.",
+    relatedCases: ["support-automation-with-escalation"],
+    relatedPosts: [
+      "ai-consulting-cost",
+      "how-to-choose-an-ai-consultant",
+      "ai-readiness-checklist-small-business",
+    ],
+    pricing: {
+      heading: "AI consulting pricing",
+      intro:
+        "Published prices in USD. Most engagements start with the audit and move up the ladder only when the previous step justifies it.",
+      tiers: [
+        {
+          name: "AI Readiness Audit — Small Business",
+          price: "$2,500",
+          priceFrom: 2500,
+          unit: "one-off",
+          duration: "2 weeks",
+          bestFor: "Small businesses taking a first, low-risk step",
+          includes: [
+            "Interviews and tool review",
+            "Ranked, costed use cases",
+            "Readout and written report",
+          ],
+          featured: true,
+        },
+        {
+          name: "Use-Case Discovery Workshop",
+          price: "$3,500",
+          priceFrom: 3500,
+          unit: "one-off",
+          duration: "1 day",
+          bestFor: "Leadership teams that need to agree priorities quickly",
+          includes: [
+            "One facilitated day with leaders and team leads",
+            "Scored and shortlisted use cases",
+            "Written summary and next steps",
+          ],
+        },
+        {
+          name: "Pilot / Proof of Concept",
+          price: "$10,000–$25,000",
+          priceFrom: 10000,
+          priceTo: 25000,
+          unit: "one-off",
+          bestFor: "A chosen use case with the data to support it",
+          includes: [
+            "One use case built and measured",
+            "Evaluation against an agreed baseline",
+            "Code and documentation you own",
+          ],
+        },
+        {
+          name: "Fractional Chief AI Officer",
+          price: "$6,000–$12,000 / month",
+          priceFrom: 6000,
+          priceTo: 12000,
+          unit: "month",
+          duration: "3-month minimum",
+          bestFor: "Companies that need a senior owner for AI",
+          includes: [
+            "8–16 hours a week",
+            "Roadmap, vendors and governance",
+            "Monthly leadership reporting",
+          ],
+        },
+        {
+          name: "Hourly advisory",
+          price: "$200 / hour",
+          priceFrom: 200,
+          unit: "hour",
+          bestFor: "Occasional questions and second opinions",
+          includes: [
+            "Ad-hoc questions answered",
+            "Vendor and proposal reviews",
+            "Booked as needed",
+          ],
+        },
+        {
+          name: "AI Managed Service",
+          price: "$2,500–$8,000 / month",
+          priceFrom: 2500,
+          priceTo: 8000,
+          unit: "month",
+          bestFor: "Teams running AI in production that want it looked after",
+          includes: [
+            "Monitoring of live AI workflows",
+            "Prompt, model and workflow improvements",
+            "Monthly report on accuracy and cost",
+          ],
+        },
+      ],
+      note: "The audit fee is credited against any build started within 90 days. Mid-market and enterprise audits, strategy and governance are priced on their own pages.",
+    },
+  },
+
+  "ai-automation/ai-consulting-for-small-business": {
+    h1: "AI Consultant for Small Business: Audit, Policy & Training",
+    tagline: "Practical AI for teams without an AI department.",
+    intro: [
+      "An AI consultant for small business helps a team of 5 to 200 people find the few tasks where AI will genuinely save hours, set rules for how staff use tools like ChatGPT, and get the first project live without hiring a specialist. It starts with a fixed-price $2,500 audit and stays proportionate to your size and budget.",
+      "A common starting point: staff already use AI tools on their own, nobody is sure what data is going into them, and the owner suspects there is time to win back but cannot see where. The AI Readiness Audit answers both halves — where the hours are and what the risks are — and ends with a short, ranked list of changes, each with a cost and an honest estimate of effort.",
+      "From there the ladder is short. An AI policy pack gives staff clear rules, a half-day training session teaches them to use the approved tools on their own work, and Motion 8 Agency’s engineers can build the first automation if it needs building. Everything is remote-first, priced in USD, and yours to keep.",
+    ],
+    deliverables: [
+      {
+        title: "Fixed-price readiness audit",
+        body: "Interviews with the people doing the work, a review of your tools and data, and a ranked list of use cases with cost, effort and estimated time saved, delivered in two weeks.",
+      },
+      {
+        title: "AI policy pack",
+        body: "An AI usage policy, an approved-tools list and plain-language staff guidance on what data can go into which tool, written for your business and ready for your HR adviser or counsel to review.",
+      },
+      {
+        title: "Tool settings review",
+        body: "A check of how Microsoft 365 Copilot, Google Gemini or ChatGPT is configured — sharing, data retention, admin controls — so the tools you already pay for are set up safely.",
+      },
+      {
+        title: "Half-day team training",
+        body: "A practical session for up to 20 people using your own documents and tasks, covering prompting, checking outputs and the policy, with a reference guide afterwards.",
+      },
+      {
+        title: "First quick win, built",
+        body: "Where the audit finds a clear candidate — inbox triage, quote drafting, report compilation — we can build it in Zapier, Make or n8n as a separately quoted follow-on.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Audit",
+        duration: "Weeks 1–2",
+        body: "Kickoff, short interviews, a review of tools and current AI use, then a readout with a ranked list of use cases and a recommended first step.",
+      },
+      {
+        phase: "Structure",
+        duration: "Week 3",
+        body: "Policy pack drafted and reviewed with you, approved-tools list agreed, and tool settings tightened where the audit found gaps.",
+      },
+      {
+        phase: "Publish",
+        duration: "Weeks 3–6",
+        body: "Team training on the approved tools, and — if you choose — the first automation built and measured against the time it used to take.",
+      },
+    ],
+    goodFit: [
+      "Owner-led businesses of 5 to 200 staff with repeated admin, inbox, quoting or reporting work",
+      "Teams already using ChatGPT or Copilot informally, with no policy in place",
+      "Owners who want a fixed price and a clear answer before spending more",
+      "Professional services firms, agencies and online retailers where time on documents and email adds up",
+    ],
+    notFit: [
+      "Businesses that need a custom AI product built from day one — AI integration is the better route",
+      "Teams without repeated processes yet, where there is little for AI to take on",
+      "Anyone wanting the policy to serve as legal advice — it is prepared for your counsel or HR adviser to review",
+    ],
+    stack: [
+      "ChatGPT Team and Enterprise",
+      "Microsoft 365 Copilot",
+      "Google Gemini for Workspace",
+      "Claude",
+      "Zapier",
+      "Make",
+      "n8n",
+      "HubSpot",
+    ],
+    engagement:
+      "The $2,500 audit, the policy pack, the workshop and the training are all fixed-price. Builds are quoted separately after the audit, and the audit fee is credited against any build started within 90 days.",
+    relatedCases: ["support-automation-with-escalation"],
+    relatedPosts: [
+      "ai-readiness-checklist-small-business",
+      "ai-consulting-cost",
+      "how-to-choose-an-ai-consultant",
+    ],
+    pricing: {
+      heading: "Small business AI consulting prices",
+      intro: "Fixed prices in USD. Start with the audit, or pick the single piece you need.",
+      tiers: [
+        {
+          name: "AI Readiness Audit",
+          price: "$2,500",
+          priceFrom: 2500,
+          unit: "one-off",
+          duration: "2 weeks",
+          bestFor: "Owners who want to know where AI fits first",
+          includes: [
+            "Interviews and tool review",
+            "Ranked, costed use cases",
+            "Readout and written report",
+          ],
+          featured: true,
+        },
+        {
+          name: "Use-Case Discovery Workshop",
+          price: "$3,500",
+          priceFrom: 3500,
+          unit: "one-off",
+          duration: "1 day",
+          bestFor: "Leadership teams agreeing priorities together",
+          includes: [
+            "Facilitated day with owners and team leads",
+            "Scored and shortlisted use cases",
+            "Written summary and next steps",
+          ],
+        },
+        {
+          name: "AI Policy Pack",
+          price: "$3,000",
+          priceFrom: 3000,
+          unit: "one-off",
+          bestFor: "Teams already using AI tools without rules",
+          includes: [
+            "AI usage policy",
+            "Approved-tools list",
+            "Plain-language staff guidance",
+          ],
+        },
+        {
+          name: "Team AI Training — Half Day",
+          price: "$2,500",
+          priceFrom: 2500,
+          unit: "one-off",
+          duration: "Half day, up to 20 people",
+          bestFor: "Staff who need safe, practical habits fast",
+          includes: [
+            "Exercises on your own tasks",
+            "Output checking and data rules",
+            "Reference guide to keep",
+          ],
+        },
+      ],
+      note: "The audit fee is credited against any build started within 90 days.",
+    },
+  },
+
+  "ai-automation/enterprise-ai-consulting": {
+    h1: "Enterprise AI Consulting & Strategy Services",
+    tagline: "AI strategy that survives security review.",
+    intro: [
+      "Enterprise AI consulting helps a larger organisation move from scattered AI experiments to a governed portfolio: which use cases to fund, which to stop, who owns each one, and what controls they need. Motion 8 Agency delivers it as an audit, a strategy and roadmap, and a governance framework, then supports delivery through pilots or fractional leadership.",
+      "The hard parts in an enterprise are rarely the model. They are data access across systems with different owners, identity and permissions, logging that satisfies audit, vendor and contract risk, and a business case that holds up when finance asks for it. Our partner James deCrescenzo has spent more than 25 years in IT architecture, cloud and cybersecurity, and the work is shaped by that: architecture and security review sit inside the strategy rather than arriving afterwards as objections.",
+      "Regulation is handled as readiness and process work alongside your legal counsel — an inventory of AI systems, use-case risk classification, documented data flows and human-oversight controls that support your obligations under frameworks such as the EU AI Act, GDPR or HIPAA. We do not give legal advice. Every deliverable, from the roadmap to the governance framework, belongs to you, and we work remote-first across US, UK, European, Gulf and Australian hours, with on-site sessions by arrangement.",
+    ],
+    deliverables: [
+      {
+        title: "Enterprise AI readiness audit",
+        body: "A review of your data estate, architecture, security posture, existing AI use (sanctioned and not), skills and operating model, with a written findings report and risk register.",
+      },
+      {
+        title: "Use-case portfolio",
+        body: "Candidate use cases from across business units scored on value, feasibility, data readiness and risk, with a shortlist to fund, a list to park and the reasoning for each.",
+      },
+      {
+        title: "Strategy and roadmap",
+        body: "A 12 to 24-month plan with owners, budgets, build-versus-buy decisions, platform choices and decision gates where a use case must prove itself before it scales.",
+      },
+      {
+        title: "Governance framework",
+        body: "AI policy, roles and approval workflow, model and vendor assessment criteria, an AI system inventory and monitoring requirements, prepared alongside your legal, risk and security teams.",
+      },
+      {
+        title: "Reference architecture",
+        body: "How models, retrieval, identity, logging and data residency fit your existing cloud — Azure, AWS or Google Cloud — so pilots are built on patterns security has already reviewed.",
+      },
+      {
+        title: "Executive and team enablement",
+        body: "Leadership briefings and role-based training so the people funding AI and the people using it share the same picture of what it can and cannot do.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Audit",
+        duration: "Weeks 1–4",
+        body: "Stakeholder interviews across business units, IT and security; inventory of current AI use; review of data, architecture and controls.",
+      },
+      {
+        phase: "Structure",
+        duration: "Weeks 4–8",
+        body: "Use-case portfolio scored and agreed, roadmap and governance framework drafted with your legal, risk and security teams, reference architecture reviewed.",
+      },
+      {
+        phase: "Publish",
+        duration: "Weeks 8–16",
+        body: "First pilots built on the reference architecture and measured against agreed baselines, with role-based training for the teams involved.",
+      },
+      {
+        phase: "Track",
+        duration: "Quarterly",
+        body: "Portfolio reviews against decision gates, governance updates as tools and obligations change, and optional fractional Chief AI Officer support between reviews.",
+      },
+    ],
+    goodFit: [
+      "Organisations with several business units where AI use is spreading faster than governance",
+      "CIOs, CTOs and COOs asked by the board for an AI plan with numbers behind it",
+      "Regulated or security-conscious sectors that need controls designed in from the start",
+      "Companies that want strategy and delivery capacity without engaging two firms",
+    ],
+    notFit: [
+      "Organisations seeking formal legal opinions on AI regulation — that stays with your counsel",
+      "Programmes that need a large consulting bench embedded on site for many months",
+      "Teams that want a strategy document with no intention of funding a pilot",
+    ],
+    stack: [
+      "Microsoft 365 Copilot",
+      "Azure OpenAI",
+      "ChatGPT Enterprise",
+      "Claude",
+      "Google Gemini and Vertex AI",
+      "Amazon Bedrock",
+      "Confluence",
+      "Python",
+    ],
+    engagement:
+      "Enterprise audits, strategy and governance are scoped after a call and quoted as fixed engagements, starting from the prices below. Pilots and fractional leadership are priced separately.",
+    relatedCases: ["support-automation-with-escalation"],
+    relatedPosts: ["how-to-choose-an-ai-consultant", "ai-consulting-cost", "rag-vs-fine-tuning"],
+    pricing: {
+      heading: "Enterprise AI consulting pricing",
+      intro:
+        "Starting prices in USD. Enterprise work is scoped after a call, because the size of the estate drives the effort.",
+      tiers: [
+        {
+          name: "AI Readiness Audit — Enterprise",
+          price: "From $25,000",
+          priceFrom: 25000,
+          unit: "one-off",
+          duration: "Scoped after a call",
+          bestFor: "Multiple business units, systems and risk owners",
+          includes: [
+            "Data, architecture and security review",
+            "Inventory of current AI use",
+            "Findings report and risk register",
+          ],
+        },
+        {
+          name: "Use-Case Discovery Workshop",
+          price: "$8,000",
+          priceFrom: 8000,
+          unit: "one-off",
+          duration: "1 day",
+          bestFor: "Executive teams aligning on priorities",
+          includes: [
+            "Facilitated day with business and IT leaders",
+            "Scored use-case shortlist",
+            "Written summary and next steps",
+          ],
+        },
+        {
+          name: "AI Strategy & Roadmap",
+          price: "From $40,000",
+          priceFrom: 40000,
+          unit: "one-off",
+          bestFor: "Boards and executives needing a funded plan",
+          includes: [
+            "Use-case portfolio and business cases",
+            "Platform and build-versus-buy decisions",
+            "Roadmap with owners and decision gates",
+          ],
+        },
+        {
+          name: "AI Governance Framework",
+          price: "$20,000–$60,000",
+          priceFrom: 20000,
+          priceTo: 60000,
+          unit: "one-off",
+          bestFor: "Organisations scaling AI under regulatory scrutiny",
+          includes: [
+            "Policy, roles and approval workflow",
+            "AI system inventory and risk classification",
+            "Prepared alongside your legal counsel",
+          ],
+        },
+      ],
+      note: "The audit fee is credited against any build started within 90 days. Mid-market organisations can use the $7,500 Growth audit, with strategy and roadmap work from $12,000 to $30,000.",
+    },
+  },
+
+  "ai-automation/ai-readiness-audit": {
+    h1: "AI Readiness Audit & Assessment Services",
+    tagline: "Know where AI pays before you spend on it.",
+    intro: [
+      "An AI readiness audit, or AI readiness assessment, is a fixed-price review of your processes, data, tools and risks that shows where AI will save real time or money, what each opportunity costs, and what must be fixed first. It takes two to three weeks for small and mid-sized businesses.",
+      "The audit looks at four things. Processes: where hours go, how often work repeats and where errors creep in. Data: whether the information a use case needs exists, is accessible and is clean enough. Tools: what you already pay for — Microsoft 365, Google Workspace, HubSpot — and what staff are using unofficially. Risk: what data is going where, who approves new tools, and what controls you would need before going further.",
+      "It is deliberately sceptical. Some ideas on your list will not be worth doing, some are better solved by a tool you can buy, and a few will need data work before AI can help; the report says so. Motion 8 Agency credits the audit fee against any build started within 90 days, so the audit is not a sunk cost if you go ahead — and if you take the plan to another team, it is written so they can deliver it.",
+    ],
+    deliverables: [
+      {
+        title: "Stakeholder and process interviews",
+        body: "Conversations with leadership and the people who do the work, mapping the processes that consume the most time and the decisions inside them.",
+      },
+      {
+        title: "Shadow AI and tool inventory",
+        body: "Which AI tools staff already use, what data goes into them, and how your existing licences are configured, so risk is visible before anything new is added.",
+      },
+      {
+        title: "Data readiness check",
+        body: "Whether the data each candidate use case depends on exists, who owns it, where it lives and whether it is good enough to use.",
+      },
+      {
+        title: "Ranked use-case list",
+        body: "Each opportunity scored on value, effort, cost and risk, with a build, buy or wait recommendation and an indicative budget.",
+      },
+      {
+        title: "Report and readout",
+        body: "A written report and a live readout with your leadership, including the first step we would take — and the ones we would not.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Kickoff",
+        duration: "Days 1–3",
+        body: "Agree scope, interviewees and access, and book the readout date so the end point is fixed from the start.",
+      },
+      {
+        phase: "Discovery",
+        duration: "Weeks 1–2",
+        body: "Interviews, tool and licence review, current AI use, and a look at the data behind each candidate use case.",
+      },
+      {
+        phase: "Analysis",
+        duration: "Week 2 (Week 3 for Growth)",
+        body: "Score use cases on value, effort, cost and risk; test the leading candidates against the data; draft the report.",
+      },
+      {
+        phase: "Readout",
+        duration: "End of week 2 or 3",
+        body: "Walk your leadership through the findings and the ranked plan, agree the first step, and hand over the report.",
+      },
+    ],
+    goodFit: [
+      "Businesses that want an independent view before buying an AI tool or hiring for it",
+      "Leaders with a long list of AI ideas and no way to choose between them",
+      "Companies where staff use AI informally and leadership wants to understand the exposure",
+      "Teams preparing a board or investor update that needs an AI plan grounded in facts",
+    ],
+    notFit: [
+      "Teams that have already chosen and scoped a use case — a pilot is the quicker route",
+      "Organisations needing a penetration test or a compliance certification audit",
+      "Anyone expecting the audit to rubber-stamp a decision that has already been made",
+    ],
+    stack: [
+      "Microsoft 365 Copilot",
+      "Google Gemini for Workspace",
+      "ChatGPT Enterprise",
+      "Claude",
+      "HubSpot",
+      "Notion and Confluence",
+      "Zapier, Make and n8n",
+      "Python for data profiling",
+    ],
+    relatedCases: ["support-automation-with-escalation"],
+    relatedPosts: [
+      "ai-readiness-checklist-small-business",
+      "ai-consulting-cost",
+      "ai-customer-support-agent-build-vs-buy",
+    ],
+    pricing: {
+      heading: "AI readiness audit pricing",
+      intro: "Three fixed scopes in USD. Pick the one that matches the number of teams and systems involved.",
+      tiers: [
+        {
+          name: "Small Business",
+          price: "$2,500",
+          priceFrom: 2500,
+          unit: "one-off",
+          duration: "2 weeks",
+          bestFor: "Small businesses with one or two core teams",
+          includes: [
+            "Interviews and process mapping",
+            "Tool, licence and current AI use review",
+            "Ranked, costed use cases and readout",
+          ],
+          featured: true,
+        },
+        {
+          name: "Growth",
+          price: "$7,500",
+          priceFrom: 7500,
+          unit: "one-off",
+          duration: "3 weeks",
+          bestFor: "Mid-market companies with several departments",
+          includes: [
+            "Everything in Small Business",
+            "Multiple departments and systems",
+            "Deeper data readiness review",
+          ],
+        },
+        {
+          name: "Enterprise",
+          price: "From $25,000",
+          priceFrom: 25000,
+          unit: "one-off",
+          duration: "Scoped after a call",
+          bestFor: "Multiple business units and risk owners",
+          includes: [
+            "Architecture and security review",
+            "Governance and operating-model gaps",
+            "Findings report and risk register",
+          ],
+        },
+      ],
+      note: "The audit fee is credited against any build started within 90 days of the readout.",
+    },
+  },
+
+  "ai-automation/ai-training-for-teams": {
+    h1: "AI Training for Employees & Teams: Hands-On Workshops",
+    tagline: "Training on your work, not on generic demos.",
+    intro: [
+      "AI training for employees teaches your teams to use tools like ChatGPT, Microsoft 365 Copilot, Gemini or Claude on their own day-to-day work: drafting, summarising, analysis and research, with clear rules on checking outputs and protecting data. Sessions are live, hands-on and built from your real tasks, so the skills transfer the next morning.",
+      "Generic AI courses teach prompts in the abstract, and adoption stalls when people go back to their desks and cannot see how it applies. Before each session we collect a handful of representative tasks from each team — anonymised where needed — and build the exercises around them. Attendees leave with prompts and checklists for their own role, not a slide deck.",
+      "Training also covers judgement: when not to use AI, how to spot a confident wrong answer, and what information must never go into an unapproved tool. If you do not yet have an AI usage policy, Motion 8 Agency can write one first so the training teaches rules you have actually adopted. All material is yours to reuse internally.",
+    ],
+    deliverables: [
+      {
+        title: "Pre-session task collection",
+        body: "A short intake with team leads to gather real examples and confirm which tools, plans and settings attendees have.",
+      },
+      {
+        title: "Live workshops",
+        body: "Half-day or full-day hands-on sessions for up to 20 people, with exercises on your own documents and workflows.",
+      },
+      {
+        title: "Six-week cohort",
+        body: "Weekly live sessions with practice assignments between them, so new habits are tested on real work and refined with the group.",
+      },
+      {
+        title: "Role-based prompt library",
+        body: "Reusable prompts, templates and checking steps for each team, delivered in Notion, Confluence or your intranet.",
+      },
+      {
+        title: "Policy and safe-use module",
+        body: "Plain-language guidance on data handling, output checking and approved tools, aligned with your AI policy.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Intake",
+        duration: "1–2 weeks before",
+        body: "Collect real tasks from team leads, confirm tools and access, and agree the measures you will use to judge the training.",
+      },
+      {
+        phase: "Sessions",
+        duration: "Half day, full day or six weeks",
+        body: "Live, hands-on training on your own work. Cohorts meet weekly with assignments in between.",
+      },
+      {
+        phase: "Handover",
+        duration: "After the sessions",
+        body: "Prompt library, exercises and guides handed over for internal reuse. Follow-up support is agreed when we scope the sessions.",
+      },
+    ],
+    goodFit: [
+      "Teams that have AI licences but low or uneven usage",
+      "Organisations rolling out Microsoft 365 Copilot, Gemini or ChatGPT Enterprise that want adoption to stick",
+      "Managers who want consistent, safe practice across a department",
+      "Businesses that have just adopted an AI policy and need staff to follow it",
+    ],
+    notFit: [
+      "Engineering teams wanting deep machine-learning or model-training courses",
+      "Groups larger than 20 in one session — split them into cohorts instead",
+      "Buyers looking for accredited certification; this is practical training, not a certificate programme",
+    ],
+    stack: [
+      "ChatGPT Team and Enterprise",
+      "Microsoft 365 Copilot",
+      "Google Gemini for Workspace",
+      "Claude",
+      "Notion and Confluence",
+      "Zapier and Make",
+    ],
+    engagement:
+      "Fixed prices per session or cohort, in USD. Remote by default, with in-person delivery by arrangement.",
+    relatedCases: [],
+    relatedPosts: ["ai-readiness-checklist-small-business", "how-to-choose-an-ai-consultant"],
+    pricing: {
+      heading: "Team AI training pricing",
+      intro: "Fixed prices in USD for up to 20 people per workshop.",
+      tiers: [
+        {
+          name: "Half-day workshop",
+          price: "$2,500",
+          priceFrom: 2500,
+          unit: "one-off",
+          duration: "Half day, up to 20 people",
+          bestFor: "Fundamentals and safe use for one team",
+          includes: [
+            "Exercises on your own tasks",
+            "Output checking and data rules",
+            "Reference guide to keep",
+          ],
+        },
+        {
+          name: "Full-day workshop",
+          price: "$4,500",
+          priceFrom: 4500,
+          unit: "one-off",
+          duration: "Full day, up to 20 people",
+          bestFor: "Role-specific workflows and longer practice",
+          includes: [
+            "Everything in the half day",
+            "Role-based workflows",
+            "Team prompt library",
+          ],
+        },
+        {
+          name: "Six-week cohort",
+          price: "$9,000",
+          priceFrom: 9000,
+          unit: "one-off",
+          duration: "6 weeks",
+          bestFor: "Teams that want habits to last",
+          includes: [
+            "Weekly live sessions",
+            "Practice assignments on real work",
+            "Prompt library and progress review",
+          ],
+        },
+      ],
+      note: "Remote by default; in-person delivery is available by arrangement.",
+    },
+  },
+
+  "ai-automation/fractional-chief-ai-officer": {
+    h1: "Fractional Chief AI Officer Services",
+    tagline: "AI leadership on the calendar, not on the payroll.",
+    intro: [
+      "A fractional Chief AI Officer is a senior AI leader who works part-time inside your business — typically 8 to 16 hours a week — to own the AI roadmap, choose vendors, run governance and make sure pilots turn into measured results. It gives you executive-level AI direction without the cost or commitment of a full-time hire.",
+      "The role exists because AI decisions now cut across every function — which tools staff may use, which vendor contracts to sign, which use cases to fund, how to answer customers asking about your AI use — and in many companies nobody owns them. A fractional CAIO holds that portfolio, runs a regular AI review with your leadership, and keeps one current view of what is live, what is being tested and what it costs.",
+      "Motion 8 Agency’s fractional CAIO works with the backing of the wider team: engineers who can build pilots, trainers for staff enablement, and partner James deCrescenzo’s 25-plus years in IT architecture, cloud and cybersecurity for the harder architecture and security calls. Engagements run remote-first with agreed overlap in your working hours, on-site days by arrangement, and everything produced — roadmaps, policies, vendor assessments — belongs to you.",
+    ],
+    deliverables: [
+      {
+        title: "AI roadmap ownership",
+        body: "A living roadmap of use cases, owners, budgets and status, reviewed with leadership every month and adjusted as results come in.",
+      },
+      {
+        title: "Vendor and platform decisions",
+        body: "Evaluation of AI tools, platforms and providers against your requirements — data handling, contract terms, total cost — with a written recommendation.",
+      },
+      {
+        title: "Governance in practice",
+        body: "Keeping the AI policy, approved-tools list and system inventory current, running approvals for new use cases and coordinating with your legal and security advisers.",
+      },
+      {
+        title: "Delivery oversight",
+        body: "Steering pilots and builds — by our engineers, your team or another vendor — against agreed success measures, and calling a halt when something is not working.",
+      },
+      {
+        title: "Leadership and board reporting",
+        body: "A monthly summary of what is live, what it is returning, what it costs and which risks need a decision.",
+      },
+    ],
+    timeline: [
+      {
+        phase: "Onboard",
+        duration: "Month 1",
+        body: "Stakeholder interviews, a review of current AI use, tools and contracts, and a baseline roadmap agreed with leadership.",
+      },
+      {
+        phase: "Prioritise",
+        duration: "Month 2",
+        body: "Use cases ranked and owners named, governance gaps closed, and the first pilot scoped with a success measure.",
+      },
+      {
+        phase: "Deliver",
+        duration: "Month 3",
+        body: "Pilots measured against their baselines, the monthly reporting rhythm in place, and a decision on the next quarter.",
+      },
+      {
+        phase: "Review",
+        duration: "End of month 3",
+        body: "A joint review of results and priorities, and an agreed next step: continue, change the level of support, or hand over to an internal lead.",
+      },
+    ],
+    goodFit: [
+      "Companies spending on AI tools or projects with no single senior owner",
+      "Leadership teams not yet ready to hire a full-time Chief AI Officer or Head of AI",
+      "Businesses with several AI initiatives running in different departments",
+      "Boards or investors asking for a credible AI plan and someone accountable for it",
+    ],
+    notFit: [
+      "Companies that need a full-time, on-site executive from day one",
+      "Teams looking mainly for hands-on engineering hours — a pilot or dedicated team fits better",
+      "Engagements shorter than three months",
+    ],
+    stack: [
+      "ChatGPT Enterprise",
+      "Microsoft 365 Copilot",
+      "Claude",
+      "Google Gemini",
+      "n8n",
+      "HubSpot",
+      "Notion and Confluence",
+      "Python",
+    ],
+    relatedCases: ["support-automation-with-escalation"],
+    relatedPosts: ["how-to-choose-an-ai-consultant", "ai-consulting-cost"],
+    pricing: {
+      heading: "Fractional Chief AI Officer pricing",
+      tiers: [
+        {
+          name: "Fractional Chief AI Officer",
+          price: "$6,000–$12,000 / month",
+          priceFrom: 6000,
+          priceTo: 12000,
+          unit: "month",
+          duration: "8–16 hours a week",
+          bestFor: "Companies that need a senior, accountable owner for AI",
+          includes: [
+            "AI roadmap and use-case portfolio",
+            "Vendor, platform and governance decisions",
+            "Delivery oversight and monthly reporting",
+          ],
+          featured: true,
+        },
+      ],
+      note: "Three-month minimum engagement. Ad-hoc AI advisory outside a retainer is available at $200 per hour. All prices in USD.",
+    },
+  },
 };

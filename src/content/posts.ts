@@ -1,3 +1,6 @@
+import { post as p_ai_consulting_cost } from "./drafts/ai-consulting-cost";
+import { post as p_ai_readiness_checklist_small_business } from "./drafts/ai-readiness-checklist-small-business";
+import { post as p_how_to_choose_an_ai_consultant } from "./drafts/how-to-choose-an-ai-consultant";
 import { post as p_get_cited_by_chatgpt_perplexity } from "./drafts/get-cited-by-chatgpt-perplexity";
 import { post as p_rag_vs_fine_tuning } from "./drafts/rag-vs-fine-tuning";
 import { post as p_ai_customer_support_agent_build_vs_buy } from "./drafts/ai-customer-support-agent-build-vs-buy";
@@ -23,7 +26,7 @@ export type Post = {
 };
 
 export const POSTS: Post[] = [
-  p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
+  p_ai_consulting_cost, p_ai_readiness_checklist_small_business, p_how_to_choose_an_ai_consultant, p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
   {
     slug: "aeo-vs-geo-vs-seo",
     title: "AEO vs GEO vs SEO: what actually changes",
