@@ -5,7 +5,7 @@ export const aiPolicyTemplate: PolicyTemplate = {
   metaTitle: "Free AI Policy Template (Acceptable Use) | Motion 8 Agency",
   metaDescription:
     "Free AI acceptable use policy template for employees: approved tools, data rules, human review, IP, disclosure and incident reporting. Ready to adapt.",
-  h1: "AI Policy Template: Free AI Acceptable Use Policy for Employees",
+  h1: "Free AI Policy Template: AI Acceptable Use Policy",
   lede:
     "A ready-to-adapt AI acceptable use policy for your staff. Copy it, replace the placeholders with your details, check it with your legal adviser and share it with your team.",
   answer:
@@ -47,9 +47,9 @@ export const aiPolicyTemplate: PolicyTemplate = {
         "At minimum: purpose and scope, a list of approved tools, data that must never be entered, acceptable and prohibited uses, a requirement for human review of outputs, rules on intellectual property and disclosure, security and access controls, how to report incidents, training expectations, who owns the policy, a review schedule and an employee acknowledgement.",
     },
     {
-      question: "Do small businesses need an AI policy?",
+      question: "What are the risks of having no AI policy at work?",
       answer:
-        "Yes. Small businesses often have fewer controls, so a single employee pasting customer data into a free AI tool can create a real privacy or contractual problem. A short policy costs little to put in place, sets clear expectations and makes it easier to answer client or insurer questions about how you handle data and AI.",
+        "Without written rules, staff decide for themselves what goes into AI tools. Customer data or contracts can end up in personal accounts you don’t control, unchecked AI errors can reach clients, and you have no documented answer when a client, insurer or auditor asks how you manage AI. A short policy closes those gaps at little cost.",
     },
     {
       question: "Is this AI policy template legally binding?",

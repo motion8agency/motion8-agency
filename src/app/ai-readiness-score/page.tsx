@@ -13,6 +13,7 @@ import {
   ToolSections,
   webApplicationSchema,
 } from "@/components/tools/ToolShared";
+import { PILLARS } from "@/content/pillars";
 import { readinessQuiz as content } from "@/content/tools/readiness-quiz";
 import { absolute, breadcrumbSchema, buildMetadata, faqSchema } from "@/lib/seo";
 
@@ -30,6 +31,9 @@ export default function AiReadinessScorePage() {
     { name: "AI & Automation", path: "/ai-automation" },
     { name: "AI Readiness Score", path: PATH },
   ];
+
+  const aiServices = PILLARS.find((p) => p.slug === "ai-automation")?.services ?? [];
+  const serviceNames = Object.fromEntries(aiServices.map((s) => [s.slug, s.name]));
 
   return (
     <>
@@ -66,7 +70,7 @@ export default function AiReadinessScorePage() {
           <SplitReveal as="h2" className={`${H2} mb-8 md:mb-10`}>
             Score your AI readiness
           </SplitReveal>
-          <ReadinessQuiz questions={content.questions} bands={content.bands} />
+          <ReadinessQuiz questions={content.questions} bands={content.bands} serviceNames={serviceNames} />
         </section>
 
         <ToolSections sections={content.sections} tone="stone" />

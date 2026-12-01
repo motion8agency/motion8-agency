@@ -49,9 +49,12 @@ function bandFor(bands: QuizBand[], score: number): QuizBand {
 export function ReadinessQuiz({
   questions,
   bands,
+  serviceNames = {},
 }: {
   questions: QuizQuestion[];
   bands: QuizBand[];
+  /** slug → display name for each band's recommended service. */
+  serviceNames?: Record<string, string>;
 }) {
   const total = questions.length;
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -166,6 +169,7 @@ export function ReadinessQuiz({
   if (!question) return null;
 
   const service = result.band.recommendedService;
+  const serviceName = serviceNames[service] ?? "AI Readiness Audit";
 
   return (
     <div className="rounded-card border border-edge-card bg-white p-6 shadow-caseLight sm:p-8 md:p-12">
@@ -243,13 +247,13 @@ export function ReadinessQuiz({
               href={`/contact?service=${encodeURIComponent(service)}`}
               variant="primary"
             >
-              Book the AI Readiness Audit
+              {service === "ai-readiness-audit" ? "Book the AI Readiness Audit" : `Talk to us about ${serviceName}`}
             </MagneticButton>
             <Link
               href={`/ai-automation/${service}`}
               className="group inline-flex min-h-11 items-center py-2 text-[14px] font-bold underline decoration-edge-stone decoration-1 underline-offset-[6px] transition-colors hover:text-terracotta-dark"
             >
-              See the audit{" "}
+              {service === "ai-readiness-audit" ? "See the audit" : `See ${serviceName}`}{" "}
               <span aria-hidden className="ml-1 inline-block transition-transform duration-300 group-hover:translate-x-1">
                 →
               </span>

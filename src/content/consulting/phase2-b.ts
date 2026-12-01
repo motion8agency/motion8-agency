@@ -947,7 +947,7 @@ export const faqs: Record<string, Faq[]> = {
 
   "ai-automation/ai-roi-audit": [
     {
-      question: "How do you measure ROI on AI tools like Copilot or ChatGPT?",
+      question: "How do you measure the return on AI tools we already pay for?",
       answer:
         "Compare the full cost — licences, usage fees, setup and staff time — with value you can evidence: hours returned on specific tasks, faster turnaround, fewer errors or costs avoided. Usage data shows who is active; interviews and task sampling show what changed. Results are given as ranges with their evidence, not one flattering figure.",
     },

@@ -82,7 +82,7 @@ export function RoiCalculator({ defaults }: { defaults: Defaults }) {
 
   const summary = `Annual hours saved ${num.format(r.annualHoursSaved)}. Annual savings ${usd.format(
     r.annualSavings,
-  )}. First-year net ${usd.format(r.firstYearNet)}. Payback: ${payback}.`;
+  )}. First-year net ${usd.format(Math.round(r.firstYearNet) || 0)}. Payback: ${payback}.`;
 
   /* Announce politely once typing settles, not on every keystroke. */
   const [announced, setAnnounced] = useState("");
@@ -190,9 +190,9 @@ export function RoiCalculator({ defaults }: { defaults: Defaults }) {
           <Result label="Annual savings" value={usd.format(r.annualSavings)} note="Value of the hours saved" />
           <Result
             label="First-year net"
-            value={usd.format(r.firstYearNet)}
+            value={usd.format(Math.round(r.firstYearNet) || 0)}
             note="Savings minus running and implementation costs"
-            tone={r.firstYearNet < 0 ? "negative" : "positive"}
+            tone={Math.round(r.firstYearNet) < 0 ? "negative" : "positive"}
           />
           <Result
             label="Payback"

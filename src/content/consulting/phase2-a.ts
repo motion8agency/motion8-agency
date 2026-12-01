@@ -32,7 +32,7 @@ export const services: Service[] = [
           "No. It is written vendor-neutral, with the reasoning behind every platform and build-versus-buy decision, so your own team or any competent provider can deliver it. Our engineers can build pilots if you want them to, but that is a separate decision.",
       },
       {
-        question: "How long does an AI strategy take?",
+        question: "How long does a roadmap engagement take?",
         answer:
           "Mid-market strategies usually take six to eight weeks from kickoff to readout. Enterprise timelines depend on the number of business units and how quickly stakeholders are available, and are agreed when we scope the work.",
       },
@@ -1012,9 +1012,9 @@ export const faqs: Record<string, Faq[]> = {
         "Yes. It can be structured around either, or around your existing risk framework, so AI governance fits processes your auditors already understand and gaps are easier to spot. Following a framework’s structure is not certification, though: ISO/IEC 42001 certificates are issued by accredited certification bodies, and we do not provide them.",
     },
     {
-      question: "How do we keep an AI policy current?",
+      question: "Who should own AI governance in our organisation?",
       answer:
-        "Give it a named owner and a review cycle, at least every six months and whenever a major tool, vendor term or regulation changes. The framework includes an intake process so new tools are assessed before staff adopt them, and an inventory showing what is in use. A fractional Chief AI Officer can run this if nobody internally owns it.",
+        "One named executive with authority across IT, risk and the business, often a CIO, COO, CISO or head of data, backed by a small group that approves new use cases. They run intake for new tools, keep the AI inventory current and trigger policy reviews when tools, vendor terms or regulation change. A fractional Chief AI Officer can fill the role if nobody internally can.",
     },
   ],
   "ai-automation/ai-compliance-readiness": [

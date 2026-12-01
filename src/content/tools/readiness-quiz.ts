@@ -5,7 +5,7 @@ export const readinessQuiz: ReadinessQuiz = {
   metaTitle: "AI Readiness Assessment Quiz: Free Score | Motion 8 Agency",
   metaDescription:
     "Take the free AI readiness assessment: 12 quick questions across data, processes, tools, people, risk and budget. Get your score and clear next steps.",
-  h1: "AI Readiness Assessment: Get Your Free AI Readiness Score",
+  h1: "Free AI Readiness Assessment Quiz: Get Your Score",
   lede:
     "Answer 12 plain-language questions about how your business runs today. In about three minutes you’ll see where you stand on data, processes, tools, people, risk and budget, and what to do next.",
   answer:
@@ -42,9 +42,9 @@ export const readinessQuiz: ReadinessQuiz = {
   ],
   faqs: [
     {
-      question: "What is an AI readiness assessment?",
+      question: "What does an AI readiness score tell you?",
       answer:
-        "An AI readiness assessment is a structured review of whether your business has what it needs to use AI well. It checks data, processes, tools, skills, risk controls and budget, then highlights gaps. A quick quiz like this one gives a directional score, while a full assessment involves interviews, system reviews and a written roadmap with priorities.",
+        "It shows how prepared your business is to adopt AI across six areas: data, processes, tools, people, risk and policy, and budget and goals. This free quiz gives a directional, self-assessed score; a full readiness assessment adds interviews, system reviews and a written roadmap with priorities. The breakdown by area usually matters more than the total.",
     },
     {
       question: "How long does the AI readiness quiz take?",

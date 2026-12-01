@@ -5,7 +5,7 @@ export const roiCalculator: RoiCalculator = {
   metaTitle: "AI ROI Calculator: Estimate Savings | Motion 8 Agency",
   metaDescription:
     "Free AI ROI calculator: estimate hours saved, annual savings, first-year net return and payback period from automating a task. Plain formula, no sign-up.",
-  h1: "AI ROI Calculator: Estimate Savings and Payback From Automation",
+  h1: "AI ROI Calculator: Estimate Savings and Payback",
   lede:
     "Enter a few numbers about one task your team does repeatedly. The calculator estimates the hours AI could save, what that’s worth each year, your first-year net return and how many months it takes to pay back.",
   answer:

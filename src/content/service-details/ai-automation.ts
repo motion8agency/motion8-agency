@@ -787,7 +787,7 @@ export const AI_AUTOMATION_DETAILS: ServiceDetailMap = {
   },
 
   "ai-automation/enterprise-ai-consulting": {
-    h1: "Enterprise AI Consulting & Strategy Services",
+    h1: "Enterprise AI Consulting Services",
     tagline: "AI strategy that survives security review.",
     intro: [
       "Enterprise AI consulting helps a larger organisation move from scattered AI experiments to a governed portfolio: which use cases to fund, which to stop, who owns each one, and what controls they need. Motion 8 Agency delivers it as an audit, a strategy and roadmap, and a governance framework, then supports delivery through pilots or fractional leadership.",

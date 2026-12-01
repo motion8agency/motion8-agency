@@ -1144,7 +1144,7 @@ export const PILLARS: Pillar[] = [
         slug: "enterprise-ai-consulting",
         name: "Enterprise AI Consulting",
         blurb: "Strategy, governance and use-case portfolios for organisations with real risk to manage.",
-        metaTitle: "Enterprise AI Consulting & Strategy | Motion 8 Agency",
+        metaTitle: "Enterprise AI Consulting Services | Motion 8 Agency",
         metaDescription:
           "Enterprise AI consulting: strategy, governance and use-case portfolios built with your IT, security and legal teams, from audit to fractional AI leadership.",
         h1: "AI strategy that survives security review.",
