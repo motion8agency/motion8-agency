@@ -1,3 +1,6 @@
+import { post as p_how_to_write_an_ai_policy } from "./drafts/how-to-write-an-ai-policy";
+import { post as p_microsoft_copilot_rollout_checklist } from "./drafts/microsoft-copilot-rollout-checklist";
+import { post as p_how_to_measure_ai_roi } from "./drafts/how-to-measure-ai-roi";
 import { post as p_ai_consulting_cost } from "./drafts/ai-consulting-cost";
 import { post as p_ai_readiness_checklist_small_business } from "./drafts/ai-readiness-checklist-small-business";
 import { post as p_how_to_choose_an_ai_consultant } from "./drafts/how-to-choose-an-ai-consultant";
@@ -26,7 +29,7 @@ export type Post = {
 };
 
 export const POSTS: Post[] = [
-  p_ai_consulting_cost, p_ai_readiness_checklist_small_business, p_how_to_choose_an_ai_consultant, p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
+  p_how_to_write_an_ai_policy, p_microsoft_copilot_rollout_checklist, p_how_to_measure_ai_roi, p_ai_consulting_cost, p_ai_readiness_checklist_small_business, p_how_to_choose_an_ai_consultant, p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
   {
     slug: "aeo-vs-geo-vs-seo",
     title: "AEO vs GEO vs SEO: what actually changes",

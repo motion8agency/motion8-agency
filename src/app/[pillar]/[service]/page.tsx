@@ -29,6 +29,7 @@ import {
 } from "@/lib/seo";
 import { PricingTiers } from "@/components/service/PricingTiers";
 import { FREE_AI_TOOLS } from "@/components/tools/toolLinks";
+import { INDUSTRIES } from "@/content/industries";
 
 const EYEBROW = "text-[11.5px] font-extrabold uppercase tracking-[.16em]";
 /* Same scale as Process, CaseStack and ServiceGrid. */
@@ -129,6 +130,8 @@ export default async function ServicePage({ params }: Params) {
   const siblings = pillar.services.filter((s) => s.slug !== service.slug);
   /* The AI consulting hub links out to the three free AI tools. */
   const freeTools = service.slug === "ai-consulting" ? FREE_AI_TOOLS : null;
+  /* …and to the per-industry AI consulting pages. */
+  const industries = service.slug === "ai-consulting" && INDUSTRIES.length ? INDUSTRIES : null;
 
   /* Full approved set from the artboards; the inline copy is the fallback. */
   const ported = getFaqs(`${pillar.slug}/${service.slug}`);
@@ -152,6 +155,7 @@ export default async function ServicePage({ params }: Params) {
         { id: "timeline", label: "Timeline" },
         { id: "overview", label: "Our approach" },
         ...(freeTools ? [{ id: "free-tools", label: "Free AI tools" }] : []),
+        ...(industries ? [{ id: "by-industry", label: "By industry" }] : []),
         ...(detail.relatedLinks?.length ? [{ id: "related", label: "Related" }] : []),
         { id: "faq", label: "FAQ" },
       ]
@@ -159,6 +163,7 @@ export default async function ServicePage({ params }: Params) {
         { id: "includes", label: "What's included" },
         { id: "process", label: "How we work" },
         ...(freeTools ? [{ id: "free-tools", label: "Free AI tools" }] : []),
+        ...(industries ? [{ id: "by-industry", label: "By industry" }] : []),
         { id: "faq", label: "FAQ" },
       ];
 
@@ -568,6 +573,48 @@ export default async function ServicePage({ params }: Params) {
               ))}
             </div>
           </Reveal>
+        )}
+
+        {/* AI consulting by industry — AI consulting hub only */}
+        {industries && (
+          <section
+            id="by-industry"
+            className={`${SECTION} border-t border-edge-card bg-cream text-light-body`}
+          >
+            <div className={EYEBROW_LIGHT}>By industry</div>
+            <SplitReveal as="h2" className={H2}>
+              AI consulting by industry
+            </SplitReveal>
+            <ul className="m-0 mt-8 list-none gap-x-10 p-0 sm:columns-2 lg:columns-4">
+              {industries.map((industry) => (
+                <li key={industry.slug} className="break-inside-avoid">
+                  <Link
+                    href={`/ai-consulting/${industry.slug}`}
+                    className="group grid min-h-11 grid-cols-[1fr_auto] items-center gap-4 border-t border-edge-card py-3.5 transition-colors hover:border-terracotta-dark"
+                  >
+                    <span className="text-[15px] font-bold transition-colors group-hover:text-terracotta-dark">
+                      {industry.name}
+                    </span>
+                    <span
+                      aria-hidden
+                      className="text-light-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-terracotta-dark"
+                    >
+                      →
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/ai-consulting"
+              className="group mt-6 inline-flex min-h-11 items-center gap-2 text-[14px] font-bold text-terracotta-dark underline decoration-1 underline-offset-[6px]"
+            >
+              See all industries
+              <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+                →
+              </span>
+            </Link>
+          </section>
         )}
 
         {/* Related services and tools */}

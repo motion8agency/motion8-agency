@@ -77,6 +77,26 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 - [AI ROI Audit](https://www.motion8agency.co/ai-automation/ai-roi-audit): For companies already paying for AI tools: usage, value, waste, and what to cut or scale.
 - [AI for Sales & Marketing Teams](https://www.motion8agency.co/ai-automation/ai-for-sales-marketing): Prospect research, content operations, CRM enrichment and lead scoring with AI.
 
+## AI consulting by industry
+
+- [AI consulting by industry](https://www.motion8agency.co/ai-consulting): Industry-specific AI use cases, regulations and systems for 16 sectors.
+- [AI consulting for fintech & payments](https://www.motion8agency.co/ai-consulting/fintech)
+- [AI consulting for insurance](https://www.motion8agency.co/ai-consulting/insurance)
+- [AI consulting for accounting firms](https://www.motion8agency.co/ai-consulting/accounting-firms)
+- [AI consulting for law firms](https://www.motion8agency.co/ai-consulting/law-firms)
+- [AI consulting for healthcare clinics](https://www.motion8agency.co/ai-consulting/healthcare-clinics)
+- [AI consulting for ecommerce and retail](https://www.motion8agency.co/ai-consulting/ecommerce-retail)
+- [AI consulting for real estate](https://www.motion8agency.co/ai-consulting/real-estate)
+- [AI consulting for hospitality](https://www.motion8agency.co/ai-consulting/hospitality)
+- [AI consulting for manufacturing](https://www.motion8agency.co/ai-consulting/manufacturing)
+- [AI consulting for logistics](https://www.motion8agency.co/ai-consulting/logistics)
+- [AI consulting for construction](https://www.motion8agency.co/ai-consulting/construction)
+- [AI consulting for SaaS](https://www.motion8agency.co/ai-consulting/saas)
+- [AI consulting for professional services](https://www.motion8agency.co/ai-consulting/professional-services)
+- [AI consulting for recruitment and staffing](https://www.motion8agency.co/ai-consulting/recruitment-staffing)
+- [AI consulting for education](https://www.motion8agency.co/ai-consulting/education)
+- [AI consulting for non-profits](https://www.motion8agency.co/ai-consulting/non-profits)
+
 ## Free AI tools
 
 - [AI Readiness Score](https://www.motion8agency.co/ai-readiness-score): Free 12-question AI readiness assessment scoring data, processes, tools, people, risk and budget — no email required.
@@ -102,6 +122,9 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 ## Blog
 
 - [Blog index](https://www.motion8agency.co/blog): Insights on search, AI and growth infrastructure
+- [How to write an AI policy for your company](https://www.motion8agency.co/blog/how-to-write-an-ai-policy)
+- [Microsoft 365 Copilot rollout checklist](https://www.motion8agency.co/blog/microsoft-copilot-rollout-checklist)
+- [How to measure AI ROI](https://www.motion8agency.co/blog/how-to-measure-ai-roi)
 - [How much does AI consulting cost in 2026?](https://www.motion8agency.co/blog/ai-consulting-cost): AI consulting cost is set by scope, company size and whether you buy a deliverable or a retainer. Here is how each moves the number, and what we charge.
 - [AI readiness checklist for small businesses](https://www.motion8agency.co/blog/ai-readiness-checklist-small-business): Seven things to check before a small business spends money on AI, each with a quick test you can run this week.
 - [How to choose an AI consultant (and the red flags to avoid)](https://www.motion8agency.co/blog/how-to-choose-an-ai-consultant): The right AI consultant leaves you with a fixed scope, a way to measure success and outputs you own. Here is how to test for that before you sign.

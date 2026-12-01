@@ -1,5 +1,6 @@
 import { CASE_STUDIES } from "@/content/cases";
 import { getFaqs } from "@/content/faqs";
+import { INDUSTRIES } from "@/content/industries";
 import { getServiceDetail } from "@/content/service-details";
 import { PILLARS, PLATFORMS, PLATFORM_PARENT } from "@/content/pillars";
 import { POSTS } from "@/content/posts";
@@ -215,6 +216,35 @@ function build(): string {
     ...list(aiPolicyTemplate.clauses.map((c) => c.heading)),
     "",
   ]);
+
+  push(
+    "## AI consulting by industry",
+    "",
+    `Index: ${url("/ai-consulting")} · Hub: ${url("/ai-automation/ai-consulting")}`,
+    "",
+    "Regulatory work is readiness and documentation alongside the client's legal counsel — not legal advice.",
+    "",
+  );
+  for (const ind of INDUSTRIES) {
+    push(
+      `### ${ind.h1}`,
+      "",
+      `URL: ${url(`/ai-consulting/${ind.slug}`)}`,
+      "",
+      ind.answer,
+      "",
+      "Use cases:",
+      ...ind.useCases.map(
+        (u) =>
+          `- **${u.title}** (${u.effort} effort) — Problem: ${u.problem} Approach: ${u.approach} Data needed: ${u.dataNeeded}`,
+      ),
+      "",
+      "Regulations:",
+      ...list(ind.regulations.map((r) => `${r.name} — ${r.note}`)),
+      "",
+      ...faqBlock(ind.faqs),
+    );
+  }
 
   push("## Contact", "", `- Start a project: ${url("/contact")}`, `- Email: ${SITE.email}`, "");
 

@@ -13,7 +13,10 @@ const FOOTER_HEADINGS = ["Company", "What we run", "Free AI tools", "Legal", "Ge
 const COLUMNS = [
   FOOTER_COLUMNS[0],
   FOOTER_COLUMNS[1],
-  FREE_AI_TOOLS.map((t) => ({ label: t.name, href: t.href })),
+  [
+    ...FREE_AI_TOOLS.map((t) => ({ label: t.name, href: t.href })),
+    { label: "AI by industry", href: "/ai-consulting" },
+  ],
   ...FOOTER_COLUMNS.slice(2),
 ];
 

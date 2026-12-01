@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { CASE_STUDIES } from "@/content/cases";
+import { INDUSTRIES } from "@/content/industries";
 import { PILLARS, PLATFORMS } from "@/content/pillars";
 import { POSTS } from "@/content/posts";
 import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
@@ -62,6 +63,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/ai-readiness-score", 0.8),
     entry("/ai-roi-calculator", 0.8),
     entry("/ai-policy-template", 0.8),
+    /* AI consulting by industry */
+    entry("/ai-consulting", 0.8),
+    ...INDUSTRIES.map((i) => entry(`/ai-consulting/${i.slug}`, 0.7)),
     /* /privacy, /terms and /thank-you stay out on purpose: they are
        noindex until they carry final signed counsel wording. */
   ];
