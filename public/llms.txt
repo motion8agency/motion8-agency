@@ -122,6 +122,8 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 27 services across 3 p
 ## Blog
 
 - [Blog index](https://www.motion8agency.co/blog): Insights on search, AI and growth infrastructure
+- [AI agents for small business: what to automate first](https://www.motion8agency.co/blog/ai-agents-for-small-business)
+- [EU AI Act for small businesses: what to do before December 2027](https://www.motion8agency.co/blog/eu-ai-act-for-smes)
 - [How to write an AI policy for your company](https://www.motion8agency.co/blog/how-to-write-an-ai-policy)
 - [Microsoft 365 Copilot rollout checklist](https://www.motion8agency.co/blog/microsoft-copilot-rollout-checklist)
 - [How to measure AI ROI](https://www.motion8agency.co/blog/how-to-measure-ai-roi)
