@@ -1,3 +1,4 @@
+import { LOCATION, type Role } from "@/content/careers";
 import type { Metadata } from "next";
 import { DIRECTORY_PROFILES, SITE, SOCIALS, TEAM } from "@/content/site";
 import { PILLARS } from "@/content/pillars";
@@ -161,6 +162,53 @@ export const organizationSchema = (): Json => {
       url: "https://labs.motion8agency.co/",
     },
     ...(sameAs.length ? { sameAs } : {}),
+  };
+};
+
+/** One JobPosting per role page, as Google for Jobs requires. */
+export const jobPostingSchema = (role: Role): Json => {
+  const ul = (items: string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "JobPosting",
+    title: role.title,
+    description: [
+      `<p>${role.lede}</p>`,
+      `<p>${role.kind}. ${LOCATION}. ${role.duration ? `${role.duration}. ` : ""}Pay: ${role.pay}.</p>`,
+      `<h3>What you’ll do</h3>${ul(role.work)}`,
+      `<h3>You’ll fit if</h3>${ul(role.fit)}`,
+      `<h3>What you get</h3>${ul(role.gain.map((g) => `${g.title}: ${g.body}`))}`,
+      `<p>To apply, email ${SITE.email} with “${role.subject}” in the subject line. ${role.send}</p>`,
+    ].join(""),
+    identifier: { "@type": "PropertyValue", name: SITE.name, value: role.slug },
+    datePosted: role.posted,
+    employmentType: role.kind === "Internship" ? "INTERN" : "FULL_TIME",
+    hiringOrganization: {
+      "@type": "Organization",
+      "@id": ORG_ID,
+      name: SITE.name,
+      sameAs: SITE.url,
+      logo: absolute("/brand/icon.png"),
+    },
+    jobLocation: {
+      "@type": "Place",
+      address: { "@type": "PostalAddress", addressCountry: "IN" },
+    },
+    directApply: false,
+    ...(role.stipend
+      ? {
+          baseSalary: {
+            "@type": "MonetaryAmount",
+            currency: "INR",
+            value: {
+              "@type": "QuantitativeValue",
+              minValue: role.stipend.min,
+              maxValue: role.stipend.max,
+              unitText: "MONTH",
+            },
+          },
+        }
+      : {}),
   };
 };
 

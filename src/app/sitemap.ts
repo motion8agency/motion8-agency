@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { ROLES } from "@/content/careers";
 import { CASE_STUDIES } from "@/content/cases";
 import { INDUSTRIES } from "@/content/industries";
 import { PILLARS, PLATFORMS } from "@/content/pillars";
@@ -45,6 +46,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  const newestRole = ROLES.length
+    ? new Date(ROLES.map((r) => r.posted).sort().at(-1)!)
+    : siteUpdated;
+
   return [
     entry("/", 1, "weekly"),
     ...pillarPages,
@@ -57,6 +62,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...postPages,
     entry("/about", 0.7),
     entry("/contact", 0.8),
+    entry("/careers", 0.7, "weekly", newestRole),
+    ...ROLES.map((r) => entry(`/careers/${r.slug}`, 0.6, "weekly", new Date(r.posted))),
     /* Landing pages — high-priority ad destinations */
     entry("/local-business-website-bundle", 0.9, "weekly"),
     /* Free AI tools */
