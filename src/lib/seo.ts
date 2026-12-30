@@ -153,6 +153,13 @@ export const organizationSchema = (): Json => {
     knowsAbout,
     founder: TEAM.filter((m) => m.founder).map((m) => ({ "@id": personId(m.name) })),
     member: TEAM.filter((m) => !m.founder).map((m) => ({ "@id": personId(m.name) })),
+    /* AI education brand, on its own site. */
+    subOrganization: {
+      "@type": "Organization",
+      "@id": "https://labs.motion8agency.co/#org",
+      name: "Motion 8 Labs",
+      url: "https://labs.motion8agency.co/",
+    },
     ...(sameAs.length ? { sameAs } : {}),
   };
 };

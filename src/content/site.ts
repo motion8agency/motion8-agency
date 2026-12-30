@@ -220,6 +220,7 @@ export const FOOTER_COLUMNS: { label: string; href: string }[][] = [
     { label: "About", href: "/about" },
     { label: "Blog", href: "/blog" },
     { label: "Careers", href: "/careers" },
+    { label: "Motion 8 Labs", href: "https://labs.motion8agency.co/" },
   ],
   [
     { label: "Digital Marketing", href: "/digital-marketing" },
