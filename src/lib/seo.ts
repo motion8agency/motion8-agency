@@ -192,7 +192,12 @@ export const jobPostingSchema = (role: Role): Json => {
     },
     jobLocation: {
       "@type": "Place",
-      address: { "@type": "PostalAddress", addressCountry: "IN" },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Ahmedabad",
+        addressRegion: "Gujarat",
+        addressCountry: "IN",
+      },
     },
     directApply: false,
     ...(role.stipend

@@ -30,7 +30,7 @@ export type Role = {
   posted: string;
 };
 
-export const LOCATION = "Hybrid, India";
+export const LOCATION = "Hybrid, Ahmedabad";
 
 const INTERN_GAIN = [
   {
@@ -53,9 +53,9 @@ export const ROLES: Role[] = [
     title: "Marketing Intern",
     kind: "Internship",
     subject: "Marketing",
-    metaTitle: "Marketing Internship, Hybrid in India | Motion 8 Agency",
+    metaTitle: "Marketing Internship in Ahmedabad | Motion 8 Agency",
     metaDescription:
-      "Three-month hybrid marketing internship at Motion 8 Agency in India. Work on content, social media, search and campaigns. ₹5,000–10,000 a month.",
+      "Three-month hybrid marketing internship at Motion 8 Agency in Ahmedabad. Work on content, social media, search and campaigns. ₹5,000–10,000 a month.",
     summary: "Help companies get seen through content, social media, search and campaigns.",
     h1: "Marketing Intern",
     lede: "Good companies stay invisible all the time. Spend three months helping ours get seen, through content, social media, search and campaigns.",
@@ -83,9 +83,9 @@ export const ROLES: Role[] = [
     title: "Sales Intern",
     kind: "Internship",
     subject: "Sales",
-    metaTitle: "Sales Internship, Hybrid in India | Motion 8 Agency",
+    metaTitle: "Sales Internship in Ahmedabad | Motion 8 Agency",
     metaDescription:
-      "Three-month hybrid sales internship at Motion 8 Agency in India. Learn research, outreach, calls and follow-ups. Stipend of ₹5,000–10,000 a month.",
+      "Three-month hybrid sales internship at Motion 8 Agency in Ahmedabad. Learn research, outreach, calls and follow-ups. Stipend of ₹5,000–10,000 a month.",
     summary: "Help the right companies find us through research, outreach, calls and follow-ups.",
     h1: "Sales Intern",
     lede: "Every project here starts with someone starting a conversation. Spend three months learning how, through research, outreach, calls and follow-ups.",
@@ -113,9 +113,9 @@ export const ROLES: Role[] = [
     title: "In-House Content Creator",
     kind: "Full-time",
     subject: "Content Creator",
-    metaTitle: "In-House Content Creator Job, India | Motion 8 Agency",
+    metaTitle: "Content Creator Job in Ahmedabad | Motion 8 Agency",
     metaDescription:
-      "Motion 8 Agency is hiring an in-house content creator in India. Plan, shoot and edit short video, reels and posts for our own brands. Hybrid role.",
+      "Motion 8 Agency is hiring an in-house content creator in Ahmedabad. Plan, shoot and edit short video, reels and posts for our own brands. Hybrid role.",
     summary: "Plan, shoot and edit the videos and posts that show people what we do.",
     h1: "In-House Content Creator",
     lede: "We build software, AI and marketing, and far too little of it gets filmed. Come and own how Motion 8 looks, sounds and shows up online.",
@@ -155,9 +155,9 @@ export const ROLES: Role[] = [
     title: "Sales Development Representative (SDR)",
     kind: "Full-time",
     subject: "SDR",
-    metaTitle: "SDR Job, Hybrid in India | Motion 8 Agency",
+    metaTitle: "SDR Job in Ahmedabad (Hybrid) | Motion 8 Agency",
     metaDescription:
-      "Motion 8 Agency is hiring a Sales Development Representative in India. Research companies abroad, start conversations and book sales calls. Hybrid role.",
+      "Motion 8 Agency is hiring a Sales Development Representative in Ahmedabad. Research companies, start conversations and book sales calls. Hybrid role.",
     summary: "Start conversations with companies abroad and turn the good ones into booked calls.",
     h1: "Sales Development Representative",
     lede: "You’ll be the first person a future client hears from. Find companies we can help, start the conversation and book the call.",

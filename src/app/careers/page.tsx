@@ -15,9 +15,9 @@ const crumbs = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Careers and Internships in India | Motion 8 Agency",
+  title: "Careers and Internships in Ahmedabad | Motion 8 Agency",
   description:
-    "Open roles at Motion 8 Agency in India: marketing intern, sales intern, in-house content creator and SDR. All hybrid. See the work and how to apply.",
+    "Open roles at Motion 8 Agency in Ahmedabad: marketing intern, sales intern, in-house content creator and SDR. All hybrid. See the work and how to apply.",
   path: "/careers",
 });
 
@@ -62,7 +62,7 @@ export default function CareersPage() {
           crumbs={crumbs}
           eyebrow="Careers"
           heading="Join us. Do the real work."
-          lede="Motion 8 builds software, AI and marketing for companies in seven countries. We’re hiring two interns and two full-time team members in India. Every role is hybrid."
+          lede="Motion 8 builds software, AI and marketing for companies in seven countries. We’re hiring two interns and two full-time team members in Ahmedabad. Every role is hybrid."
           primary={{ label: "See open roles", href: "#roles" }}
           secondary={{ label: "See our work", href: "/our-work" }}
         />
