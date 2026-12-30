@@ -60,13 +60,13 @@ export const ROLES: Role[] = [
     subject: "Marketing",
     metaTitle: "Marketing Internship, Ahmedabad or Remote | Motion 8 Agency",
     metaDescription:
-      "Three-month marketing internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Content, social media and campaigns. ₹5,000–10,000 a month.",
+      "Three-month marketing internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Content, social media and campaigns. ₹5,000–15,000 a month.",
     summary: "Help companies get seen through content, social media, search and campaigns.",
     h1: "Marketing Intern",
     lede: "Good companies stay invisible all the time. Spend three months helping ours get seen, through content, social media, search and campaigns.",
     duration: "3 months",
-    pay: "₹5,000–10,000 a month",
-    stipend: { min: 5000, max: 10000 },
+    pay: "₹5,000–15,000 a month",
+    stipend: { min: 5000, max: 15000 },
     work: [
       "Write and schedule posts, captions and short articles",
       "Research what customers search for, and what competitors publish",
@@ -91,13 +91,13 @@ export const ROLES: Role[] = [
     subject: "Sales",
     metaTitle: "Sales Internship, Ahmedabad or Remote | Motion 8 Agency",
     metaDescription:
-      "Three-month sales internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Learn research, outreach and calls. ₹5,000–10,000 a month.",
+      "Three-month sales internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Learn research, outreach and calls. ₹5,000–15,000 a month.",
     summary: "Help the right companies find us through research, outreach, calls and follow-ups.",
     h1: "Sales Intern",
     lede: "Every project here starts with someone starting a conversation. Spend three months learning how, through research, outreach, calls and follow-ups.",
     duration: "3 months",
-    pay: "₹5,000–10,000 a month",
-    stipend: { min: 5000, max: 10000 },
+    pay: "₹5,000–15,000 a month",
+    stipend: { min: 5000, max: 15000 },
     work: [
       "Research companies and find the right person to speak to",
       "Write short, personal emails and LinkedIn messages",
