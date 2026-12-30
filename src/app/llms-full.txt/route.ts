@@ -1,4 +1,4 @@
-import { LOCATION, ROLES } from "@/content/careers";
+import { locationOf, ROLES } from "@/content/careers";
 import { CASE_STUDIES } from "@/content/cases";
 import { getFaqs } from "@/content/faqs";
 import { INDUSTRIES } from "@/content/industries";
@@ -253,7 +253,7 @@ function build(): string {
       `### ${r.title}`,
       "",
       `URL: ${url(`/careers/${r.slug}`)}`,
-      `${r.kind} · ${LOCATION} · ${r.duration ? `${r.duration} · ` : ""}Pay: ${r.pay} · Posted: ${r.posted}`,
+      `${r.kind} · ${locationOf(r)} · ${r.duration ? `${r.duration} · ` : ""}Pay: ${r.pay} · Posted: ${r.posted}`,
       "",
       r.lede,
       "",

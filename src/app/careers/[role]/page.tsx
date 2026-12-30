@@ -7,7 +7,7 @@ import { MagneticButton } from "@/components/MagneticButton";
 import { Nav } from "@/components/Nav";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/service/Reveal";
-import { applyHref, getRole, LOCATION, ROLES } from "@/content/careers";
+import { applyHref, getRole, locationOf, ROLES } from "@/content/careers";
 import { SITE } from "@/content/site";
 import { breadcrumbSchema, buildMetadata, jobPostingSchema } from "@/lib/seo";
 
@@ -39,7 +39,7 @@ export default async function RolePage({ params }: Params) {
   ];
   const facts = [
     ["Type", role.kind],
-    ["Location", LOCATION],
+    ["Location", locationOf(role)],
     ...(role.duration ? [["Duration", role.duration]] : []),
     [role.stipend ? "Stipend" : "Pay", role.pay],
   ];

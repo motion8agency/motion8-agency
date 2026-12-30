@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Nav } from "@/components/Nav";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/service/Reveal";
-import { applyHref, LOCATION, ROLES } from "@/content/careers";
+import { applyHref, locationOf, ROLES } from "@/content/careers";
 import { SITE } from "@/content/site";
 import { absolute, breadcrumbSchema, buildMetadata } from "@/lib/seo";
 
@@ -17,7 +17,7 @@ const crumbs = [
 export const metadata = buildMetadata({
   title: "Careers and Internships in Ahmedabad | Motion 8 Agency",
   description:
-    "Open roles at Motion 8 Agency in Ahmedabad: marketing intern, sales intern, in-house content creator and SDR. All hybrid. See the work and how to apply.",
+    "Open roles at Motion 8 Agency in Ahmedabad: marketing intern, sales intern, in-house content creator and SDR. Hybrid, with remote internships. How to apply.",
   path: "/careers",
 });
 
@@ -32,7 +32,7 @@ const STEPS = [
   },
   {
     title: "We talk",
-    body: "If it looks like a fit, we’ll set up a call about the work, the hybrid set-up and the pay.",
+    body: "If it looks like a fit, we’ll set up a call about the work, where you’ll work from and the pay.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function CareersPage() {
           crumbs={crumbs}
           eyebrow="Careers"
           heading="Join us. Do the real work."
-          lede="Motion 8 builds software, AI and marketing for companies in seven countries. We’re hiring two interns and two full-time team members in Ahmedabad. Every role is hybrid."
+          lede="Motion 8 builds software, AI and marketing for companies in seven countries. We’re hiring two interns and two full-time team members in Ahmedabad. Every role is hybrid, and interns can also work remotely."
           primary={{ label: "See open roles", href: "#roles" }}
           secondary={{ label: "See our work", href: "/our-work" }}
         />
@@ -93,7 +93,7 @@ export default function CareersPage() {
                     {role.summary}
                   </p>
                   <dl className="m-0 mt-7 flex flex-wrap gap-x-10 gap-y-4 border-t border-edge-card pt-6 text-[15px]">
-                    <Fact label="Location" value={LOCATION} />
+                    <Fact label="Location" value={locationOf(role)} />
                     {role.duration && <Fact label="Duration" value={role.duration} />}
                     <Fact label={role.stipend ? "Stipend" : "Pay"} value={role.pay} />
                   </dl>

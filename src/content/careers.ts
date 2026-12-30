@@ -10,6 +10,8 @@ export type Role = {
   slug: string;
   title: string;
   kind: "Internship" | "Full-time";
+  /** True when the role can be fully remote as well as hybrid. */
+  remote?: boolean;
   /** Subject line applicants use, so the inbox can be filtered. */
   subject: string;
   metaTitle: string;
@@ -30,7 +32,9 @@ export type Role = {
   posted: string;
 };
 
-export const LOCATION = "Hybrid, Ahmedabad";
+/** Where the work happens. `remote` roles can also be done fully from home. */
+export const locationOf = (role: Role) =>
+  role.remote ? "Hybrid in Ahmedabad, or remote" : "Hybrid, Ahmedabad";
 
 const INTERN_GAIN = [
   {
@@ -43,7 +47,7 @@ const INTERN_GAIN = [
   },
   {
     title: "People to learn from",
-    body: "You sit with the marketers, engineers and designers who run the work, and get feedback on yours.",
+    body: "You work with the marketers, engineers and designers who run the work, and get feedback on yours.",
   },
 ];
 
@@ -52,10 +56,11 @@ export const ROLES: Role[] = [
     slug: "marketing-intern",
     title: "Marketing Intern",
     kind: "Internship",
+    remote: true,
     subject: "Marketing",
-    metaTitle: "Marketing Internship in Ahmedabad | Motion 8 Agency",
+    metaTitle: "Marketing Internship, Ahmedabad or Remote | Motion 8 Agency",
     metaDescription:
-      "Three-month hybrid marketing internship at Motion 8 Agency in Ahmedabad. Work on content, social media, search and campaigns. ₹5,000–10,000 a month.",
+      "Three-month marketing internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Content, social media and campaigns. ₹5,000–10,000 a month.",
     summary: "Help companies get seen through content, social media, search and campaigns.",
     h1: "Marketing Intern",
     lede: "Good companies stay invisible all the time. Spend three months helping ours get seen, through content, social media, search and campaigns.",
@@ -82,10 +87,11 @@ export const ROLES: Role[] = [
     slug: "sales-intern",
     title: "Sales Intern",
     kind: "Internship",
+    remote: true,
     subject: "Sales",
-    metaTitle: "Sales Internship in Ahmedabad | Motion 8 Agency",
+    metaTitle: "Sales Internship, Ahmedabad or Remote | Motion 8 Agency",
     metaDescription:
-      "Three-month hybrid sales internship at Motion 8 Agency in Ahmedabad. Learn research, outreach, calls and follow-ups. Stipend of ₹5,000–10,000 a month.",
+      "Three-month sales internship at Motion 8 Agency, hybrid in Ahmedabad or remote. Learn research, outreach and calls. ₹5,000–10,000 a month.",
     summary: "Help the right companies find us through research, outreach, calls and follow-ups.",
     h1: "Sales Intern",
     lede: "Every project here starts with someone starting a conversation. Spend three months learning how, through research, outreach, calls and follow-ups.",

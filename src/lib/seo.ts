@@ -1,4 +1,4 @@
-import { LOCATION, type Role } from "@/content/careers";
+import { locationOf, type Role } from "@/content/careers";
 import type { Metadata } from "next";
 import { DIRECTORY_PROFILES, SITE, SOCIALS, TEAM } from "@/content/site";
 import { PILLARS } from "@/content/pillars";
@@ -174,7 +174,7 @@ export const jobPostingSchema = (role: Role): Json => {
     title: role.title,
     description: [
       `<p>${role.lede}</p>`,
-      `<p>${role.kind}. ${LOCATION}. ${role.duration ? `${role.duration}. ` : ""}Pay: ${role.pay}.</p>`,
+      `<p>${role.kind}. ${locationOf(role)}. ${role.duration ? `${role.duration}. ` : ""}Pay: ${role.pay}.</p>`,
       `<h3>What you’ll do</h3>${ul(role.work)}`,
       `<h3>You’ll fit if</h3>${ul(role.fit)}`,
       `<h3>What you get</h3>${ul(role.gain.map((g) => `${g.title}: ${g.body}`))}`,
@@ -200,6 +200,13 @@ export const jobPostingSchema = (role: Role): Json => {
       },
     },
     directApply: false,
+    /* Google's flag for jobs that may be done fully from home. */
+    ...(role.remote
+      ? {
+          jobLocationType: "TELECOMMUTE",
+          applicantLocationRequirements: { "@type": "Country", name: "India" },
+        }
+      : {}),
     ...(role.stipend
       ? {
           baseSalary: {
