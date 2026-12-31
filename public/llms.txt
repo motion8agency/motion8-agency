@@ -122,6 +122,7 @@ Motion 8 Agency (Motion 8) is a full-stack growth agency: 45 services across 3 p
 ## Blog
 
 - [Blog index](https://www.motion8agency.co/blog): Insights on search, AI and growth infrastructure
+- [How to redesign a website without losing SEO](https://www.motion8agency.co/blog/website-redesign-without-losing-seo)
 - [How much does it cost to build an AI chatbot or agent in 2027?](https://www.motion8agency.co/blog/ai-chatbot-development-cost)
 - [Outsourcing software development to India: a guide for US, UK and EU firms](https://www.motion8agency.co/blog/outsourcing-software-development-to-india)
 - [AI agents for small business: what to automate first](https://www.motion8agency.co/blog/ai-agents-for-small-business)

@@ -1,3 +1,4 @@
+import { post as p_website_redesign_without_losing_seo } from "./drafts/website-redesign-without-losing-seo";
 import { post as p_ai_chatbot_development_cost } from "./drafts/ai-chatbot-development-cost";
 import { post as p_outsourcing_software_development_to_india } from "./drafts/outsourcing-software-development-to-india";
 import { post as p_eu_ai_act_for_smes } from "./drafts/eu-ai-act-for-smes";
@@ -33,7 +34,7 @@ export type Post = {
 };
 
 export const POSTS: Post[] = [
-  p_ai_chatbot_development_cost, p_outsourcing_software_development_to_india, p_ai_agents_for_small_business, p_eu_ai_act_for_smes, p_how_to_write_an_ai_policy, p_microsoft_copilot_rollout_checklist, p_how_to_measure_ai_roi, p_ai_consulting_cost, p_ai_readiness_checklist_small_business, p_how_to_choose_an_ai_consultant, p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
+  p_website_redesign_without_losing_seo, p_ai_chatbot_development_cost, p_outsourcing_software_development_to_india, p_ai_agents_for_small_business, p_eu_ai_act_for_smes, p_how_to_write_an_ai_policy, p_microsoft_copilot_rollout_checklist, p_how_to_measure_ai_roi, p_ai_consulting_cost, p_ai_readiness_checklist_small_business, p_how_to_choose_an_ai_consultant, p_get_cited_by_chatgpt_perplexity, p_rag_vs_fine_tuning, p_ai_customer_support_agent_build_vs_buy, p_mvp_development_cost, p_hire_dedicated_development_team, p_shopify_plus_migration_checklist,
   {
     slug: "aeo-vs-geo-vs-seo",
     title: "AEO vs GEO vs SEO: what actually changes",
